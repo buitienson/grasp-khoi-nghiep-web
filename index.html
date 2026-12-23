@@ -2,9 +2,9 @@
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Đào tạo khởi nghiệp | GRASP Culture &amp; Creative Hub</title>
 <meta name="claude:search" content="Trang giới thiệu và học trực tuyến các khóa khởi nghiệp, đổi mới sáng tạo của GRASP. Khách chọn tình trạng của mình để vào trang khóa học tương ứng, hoặc làm bài đánh giá sáu câu. Mỗi khóa có lộ trình bài, mỗi bài gồm nội dung, thực hành và kiểm tra, kèm công cụ tính và biểu mẫu. Giao diện trắng, xanh đậm. Landing page, online course, academy, LMS.">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#202124;--mute:#5f6368;--line:#dadce0;--soft:#e3f2fd;--blue:#2f7cf6;--navy:#14386b;--sun:#f9ab00;--sunsoft:#fef7e0;--red:#d93025;--green:#188038;--dark:#111;--paper:#fff;--focus:#e0a100;--w:max(4vw,16px,calc((100vw - 1160px)/2))}
+:root{color-scheme:light;--ink:#202124;--mute:#5f6368;--line:#dadce0;--soft:#e3f2fd;--blue:#2f7cf6;--navy:#14386b;--sun:#f9ab00;--sunsoft:#fef7e0;--red:#d93025;--green:#188038;--dark:#111;--toon:Bangers,Impact,sans-serif;--sky1:#7cc6e4;--sky2:#fff0cb;--cream:#fff8df;--paper:#fff;--focus:#e0a100;--w:max(4vw,16px,calc((100vw - 1160px)/2))}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
 html{overflow-x:clip}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.2;margin:0;font-weight:400}h3{font-weight:500}h1{font-size:clamp(30px,4vw,42px)}h2{font-size:clamp(24px,2.6vw,30px)}h3{font-size:18px}
@@ -42,9 +42,24 @@ header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:n
 @media(max-width:900px){.hero,.pbox{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:minmax(0,1fr)}.tag{right:8px}}
 @media(max-width:520px){.four{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band hero" id="trang-chu"><div><h1><span>Đào tạo Khởi nghiệp</span> và Đổi mới sáng tạo</h1><p>Năm khóa ngắn theo từng giai đoạn của dự án. Học trực tuyến, làm bài tập trên chính dự án của bạn.</p><div class="acts"><a class="btn" href="#khoa-hoc">Xem các khóa học</a><a class="btn alt" href="#danh-gia">Làm bài đánh giá</a></div></div><div class="ph"><img src="img/00-trang-chu.jpg" alt="Nhóm khởi nghiệp trao đổi quanh bàn làm việc" width="1536" height="1024"><div class="tag t1"><b>5</b>khóa học</div><div class="tag t2"><b>16</b>bài học</div></div></section>
+<section class="band hero" id="trang-chu"><div><h1><span>Đào tạo Khởi nghiệp</span> và Đổi mới sáng tạo</h1><p>Năm khóa ngắn theo từng giai đoạn của dự án. Học trực tuyến, làm bài tập trên chính dự án của bạn.</p><div class="acts"><a class="btn" href="#khoa-hoc">Xem các khóa học</a><a class="btn alt" href="#danh-gia">Làm bài đánh giá</a></div></div><div class="ph"><img src="img/00-trang-chu.jpg" alt="Học viên thảo luận kế hoạch khởi nghiệp trong lớp học" width="1536" height="1024"><div class="tag t1"><b>5</b>khóa học</div><div class="tag t2"><b>16</b>bài học</div></div></section>
 <section class="band ctr"><h2>Học đúng việc dự án <span>đang cần</span></h2><div class="four"><div><h3>Học theo giai đoạn</h3><p>Mỗi khóa dành cho một giai đoạn, từ tìm khách hàng đến gọi vốn.</p><div class="n n1">5</div><p>khóa học</p></div><div><h3>Làm trên dự án thật</h3><p>Bài thực hành áp dụng ngay vào dự án của bạn.</p><div class="n n2">16</div><p>bài học</p></div><div><h3>Công cụ tính sẵn</h3><p>Runway, pha loãng cổ phần và LTV:CAC.</p><div class="n n3">3</div><p>công cụ tính</p></div><div><h3>Biểu mẫu dùng ngay</h3><p>Sao chép vào Word hoặc Google Docs để điền.</p><div class="n n4">4</div><p>biểu mẫu</p></div></div></section>
-<section class="band ctr" style="padding-top:0"><h2>Bạn đang ở giai đoạn nào?</h2><div class="chips" id="pick"></div></section>
+<style>
+.road{padding-bottom:clamp(40px,5vw,68px)}.road .ctr{padding-bottom:24px}
+.rd.live{height:340vh}.rd-st{position:relative;margin:0 var(--w);border-radius:28px;overflow:hidden;background:linear-gradient(180deg,var(--sky1),var(--sky2));box-shadow:10px 10px 0 var(--dark);min-height:420px}
+.rd.live .rd-st{position:sticky;top:64px;height:min(76vh,640px)}
+#rdc{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rd-card{position:relative;z-index:1;margin:16px;max-width:360px;background:var(--cream);border:2px solid var(--ink);border-radius:14px;padding:14px 18px 16px}
+.rd-card small{font-size:14px;color:var(--mute)}.rd-card h3{font:400 30px/1.05 var(--toon);margin-top:2px}.rd-card p{font-size:15px;margin-top:6px}.rd-card .btn{min-height:40px;padding:8px 18px;margin-top:12px;font-size:15px}
+.rd-stops{position:relative;z-index:1;list-style:none;margin:0;padding:0 16px 16px;display:flex;flex-wrap:wrap;gap:8px}
+.rd.live .rd-stops{position:absolute;left:0;right:0;bottom:0}
+.rd-stops button{min-height:40px;padding:6px 14px;border:2px solid var(--ink);border-radius:22px;background:var(--cream);color:var(--ink);font-size:14px;font-weight:500}
+.rd-stops button[aria-current=step]{background:var(--ink);color:var(--cream)}.rd-stops button:hover{transform:none;background:var(--sun)}
+.rd-stops b{font-weight:600;margin-right:6px}
+@media(max-width:640px){.rd-card{max-width:none;margin:10px}.rd-card h3{font-size:24px}.rd-stops button span{display:none}.rd-stops b{margin:0}.rd-stops{gap:6px;padding:0 10px 10px}}
+</style>
+<section class="road"><div class="band ctr"><h2>Từ ý tưởng tới <span>tăng trưởng</span></h2><p style="margin:12px auto 0">Cuộn xuống để đi cùng nhà sáng lập qua bảy chặng.</p></div>
+<div class="rd" id="rd"><div class="rd-st"><canvas id="rdc" aria-hidden="true"></canvas><div class="rd-card" id="rdcard" aria-live="polite"></div><ol class="rd-stops" id="rdstops" aria-label="Các chặng"></ol></div></div></section>
 <section class="band ctr lst" id="khoa-hoc"><h2>Chọn khóa học <span>phù hợp</span> với dự án</h2><div class="cards" id="crs"></div></section>
 <section class="band cta"><div class="pbox"><div><h2>Chưa rõ nên học khóa nào?</h2><p>Sáu câu hỏi về những việc dự án đã làm, rồi nhận gợi ý khóa học phù hợp.</p></div><a class="btn" href="#danh-gia">Làm bài đánh giá</a></div></section>
 </main>
@@ -116,7 +131,16 @@ if(goal==2&&s<2)add(6,'Phù hợp với mục tiêu tăng khách trả tiền');
 return{s,L}};
 const node=(i,k,p)=>`<li class="${done(i)?'d':''}"><span>${k}</span><a href="#bai-${i+1}"><b>${LESSONS[i].t}</b><p>${p}${done(i)?'. Đã hoàn thành':''}</p></a></li>`;
 const IMG=['01-khach-hang','02-san-pham','03-doanh-thu','04-goi-von','05-doi-moi'];
-const home=()=>{$('pick').innerHTML=STAGES.map((s,k)=>`<a href="#khoa-${k+1}">${s[2]}</a>`).join('')+'<a href="#danh-gia">Tôi chưa rõ, giúp tôi chọn</a>';
+const STOPS=[['Ý tưởng','Bắt đầu từ một vấn đề bạn muốn giải quyết. Chưa rõ nên học gì thì làm bài đánh giá.','#danh-gia','Làm bài đánh giá'],...STAGES.map((s,k)=>[s[0],s[1],'#khoa-'+(k+1),'Vào khóa học']),['Tăng trưởng','Doanh nghiệp lớn mạnh và bền vững. Kỳ lân là giấc mơ chung của nhà sáng lập.','#khoa-hoc','Xem các khóa học']];
+const road=()=>{let cur=-1;if(LESSONS.some((l,i)=>done(i))){const k=STAGES.findIndex((s,k)=>byS[k].some(i=>!done(i)));cur=k<0?6:k+1}
+const on=i=>{const s=STOPS[i];$('rdcard').innerHTML=`<small>Chặng ${i+1}/7${i==cur?', bạn đang ở đây':''}</small><h3>${s[0]}</h3><p>${s[1]}</p><a class="btn" href="${s[2]}">${s[3]}</a>`};
+window.ROAD={stops:STOPS,current:cur,onStation:i=>{on(i);[...$('rdstops').children].forEach((li,j)=>j==i?li.firstChild.setAttribute('aria-current','step'):li.firstChild.removeAttribute('aria-current'))}};
+$('rdstops').innerHTML=STOPS.map((s,i)=>`<li><button type="button" data-i="${i}"><b>${i+1}</b><span>${s[0]}</span></button></li>`).join('');
+$('rdstops').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;window.roadGo?roadGo(i):ROAD.onStation(i)};
+ROAD.onStation(cur>=0?cur:0);
+if(!road.io){road.io=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;road.io.disconnect();const add=(src,ok)=>{const t=document.createElement('script');t.src=src;t.onload=ok;document.head.append(t)};
+add('https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js',()=>add('road.js',()=>{try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('rd').classList.add('live');startRoad()}catch(err){console.error(err);$('rd').classList.remove('live')}}))},{rootMargin:'600px'});road.io.observe($('rd'))}};
+const home=()=>{road();
 $('crs').innerHTML=STAGES.map((s,k)=>`<article class="card"><img src="img/${IMG[k]}.jpg" alt="" width="1536" height="1024" loading="lazy"><h3>${s[0]}</h3><p class="mute">${byS[k].length} bài</p><p>${s[1]}</p><div class="gap"></div><a class="btn" href="#khoa-${k+1}">Vào khóa học</a></article>`).join('')};
 const test=()=>{if(st.ok){const p=plan(st.a),s=STAGES[p.s];$('tq').innerHTML=`<p class="mute" style="margin:0">Khóa học đề xuất</p><h1>${s[0]}</h1><p>${s[1]}</p><div class="row"><a class="btn" href="#khoa-${p.s+1}">Vào khóa học</a><button type="button" class="lnk" data-re>Làm lại đánh giá</button></div>${p.L.length?`<h2 style="margin-top:44px">Bài nên học thêm</h2><ul class="path">${p.L.map((x,k)=>node(x[0],k+1,x[1])).join('')}</ul>`:''}`}
 else $('tq').innerHTML=`<div class="mute">Câu ${qi+1}/${Q.length}</div><div class="bar"><i style="width:${(qi+1)/Q.length*100}%"></i></div><h1 style="font-size:clamp(24px,3vw,32px);margin-top:26px">${Q[qi][0]}</h1><div class="opt">${Q[qi][1].map((x,i)=>`<button type="button" data-o="${i}" aria-pressed="${st.a[qi]===i}">${x}</button>`).join('')}</div>${qi?'<button type="button" class="lnk" data-back>Quay lại câu trước</button>':''}`};
