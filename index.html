@@ -2,12 +2,12 @@
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Đào tạo khởi nghiệp | GRASP Culture &amp; Creative Hub</title>
 <meta name="claude:search" content="Trang giới thiệu và học trực tuyến các khóa khởi nghiệp, đổi mới sáng tạo của GRASP. Khách chọn tình trạng của mình để vào trang khóa học tương ứng, hoặc làm bài đánh giá sáu câu. Mỗi khóa có lộ trình bài, mỗi bài gồm nội dung, thực hành và kiểm tra, kèm công cụ tính và biểu mẫu. Giao diện trắng, xanh đậm. Landing page, online course, academy, LMS.">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#15233d;--mute:#56627a;--line:#dde4ee;--soft:#f1f7ff;--blue:#1557d4;--navy:#14386b;--sun:#ffc53d;--sunsoft:#fff6dc;--paper:#fff;--focus:#e0a100;--w:max(4vw,16px,calc((100vw - 1160px)/2))}
+:root{color-scheme:light;--ink:#202124;--mute:#5f6368;--line:#dadce0;--soft:#e3f2fd;--blue:#2f7cf6;--navy:#14386b;--sun:#f9ab00;--sunsoft:#fef7e0;--red:#d93025;--green:#188038;--dark:#111;--paper:#fff;--focus:#e0a100;--w:max(4vw,16px,calc((100vw - 1160px)/2))}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
 html{overflow-x:clip}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.25;margin:0;font-weight:600}h1{font-size:clamp(30px,4vw,42px)}h2{font-size:clamp(24px,2.6vw,30px)}h3{font-size:18px}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:400}h3{font-weight:500}h1{font-size:clamp(30px,4vw,42px)}h2{font-size:clamp(24px,2.6vw,30px)}h3{font-size:18px}
 p{margin:12px 0 0;max-width:68ch}a{color:var(--blue)}.mute{color:var(--mute)}[hidden]{display:none!important}
 button,.btn{font-family:inherit;font-weight:500;font-size:16px;line-height:1.3;min-height:46px;padding:11px 20px;border:1px solid var(--blue);border-radius:999px;background:var(--blue);color:#fff;cursor:pointer;transition:transform .15s,background-color .15s;text-decoration:none;display:inline-flex;align-items:center}
 .alt{background:var(--paper);color:var(--blue)}button:hover,.btn:hover{transform:translateY(-1px)}button:active,.btn:active{transform:none}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
@@ -16,7 +16,7 @@ button,.btn{font-family:inherit;font-weight:500;font-size:16px;line-height:1.3;m
 </style></head><body>
 <style>
 header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:0 var(--w);display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
-header>a{font-weight:600;font-size:21px;color:var(--navy);text-decoration:none;margin-right:auto;padding:12px 0}header>a small{font-weight:500;font-size:14px;color:var(--mute);margin-left:6px}
+header>a{font-weight:600;font-size:21px;color:var(--ink);text-decoration:none;margin-right:auto;padding:12px 0}header>a small{font-weight:500;font-size:14px;color:var(--mute);margin-left:6px}
 header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:none;padding:16px 0;font-size:15px;border-bottom:3px solid transparent;margin-bottom:-1px}header nav a[aria-current]{border-color:var(--blue);color:var(--blue);font-weight:500}
 @media(max-width:640px){header{position:static}header>a{width:100%;padding-bottom:0}header nav{width:100%;justify-content:space-between;gap:10px}header nav a{padding:10px 0}}
 </style>
@@ -24,29 +24,29 @@ header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:n
 
 <main id="home">
 <style>
-.hero{background:linear-gradient(180deg,var(--soft),var(--paper));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(36px,5vw,64px)}
-.hero h1{font-size:clamp(36px,5.2vw,62px);line-height:1.1;color:var(--navy);overflow-wrap:break-word}
-.hero p{font-size:clamp(18px,1.6vw,21px);color:var(--mute)}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.ph{position:relative}.ph::before{content:"";position:absolute;inset:auto -14px -14px auto;width:58%;height:62%;background:var(--sun);border-radius:28px}
-.ph img,.card img,.chead img{display:block;width:100%;object-fit:cover;background:var(--soft)}
-.ph img{position:relative;aspect-ratio:3/2;border-radius:24px}
-.stage h2,.lst h2{color:var(--navy)}
-.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:22px}
-.chips a{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:500;line-height:1.4;transition:transform .15s,border-color .15s}
-.chips a:hover{border-color:var(--blue);transform:translateY(-2px)}.chips b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--sunsoft);color:var(--navy);display:grid;place-items:center;font-weight:600}
-.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;margin-top:26px}
-.card{grid-column:span 2;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:var(--paper);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
-.card:nth-child(4),.card:nth-child(5){grid-column:span 3}.card:hover{transform:translateY(-3px);border-color:var(--blue)}
-.card img{aspect-ratio:3/2}.card div{padding:18px 20px 22px}.card h3{font-size:20px;color:var(--navy)}.card p{margin-top:6px;font-size:15px}.card span{display:block;margin-top:12px;color:var(--blue);font-weight:500}
-.lst{background:var(--soft)}.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px 48px;margin-top:22px}.three p{margin-top:6px}.three h3{display:flex;align-items:center;gap:12px}.three h3 b{width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center}
-.cta{background:var(--sunsoft);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}.cta h2{color:var(--navy)}
-@media(max-width:860px){.hero,.cta{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;padding-top:clamp(36px,5vw,72px)}
+.hero h1{font-size:clamp(36px,4.6vw,56px);line-height:1.15;overflow-wrap:break-word}.hero h1 span,.ctr h2 span{color:var(--blue)}
+.hero p{font-size:18px;color:var(--mute)}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ph{position:relative}.ph img,.card img,.chead img{display:block;width:100%;height:auto;object-fit:cover;background:var(--soft)}.ph img{aspect-ratio:4/3;border-radius:24px}
+.tag{position:absolute;right:-12px;background:var(--paper);border:1px solid var(--ink);border-radius:14px;padding:8px 16px;line-height:1.25;text-align:center;font-size:12px}.tag b{display:block;font-size:24px;font-weight:500}
+.tag.t1{bottom:96px}.tag.t1 b{color:var(--blue)}.tag.t2{bottom:24px}.tag.t2 b{color:var(--green)}
+.ctr{text-align:center}.ctr h2{font-size:clamp(28px,3.6vw,44px);max-width:30ch;margin:0 auto}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px auto 0;max-width:980px}
+.chips a{padding:12px 22px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;line-height:1.35;transition:border-color .15s,background-color .15s}.chips a:hover{border-color:var(--blue);background:var(--soft)}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 48px;margin-top:48px;text-align:left}.four h3{font-size:24px;font-weight:400}.four p{font-size:15px;margin-top:10px}
+.four .n{font-size:clamp(40px,4.4vw,56px);line-height:1;margin-top:28px}.n1{color:var(--red)}.n2{color:var(--blue)}.n3{color:var(--sun)}.n4{color:var(--green)}
+.lst{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin:44px auto 0;max-width:1120px;text-align:left}
+.card{background:var(--paper);border-radius:28px;padding:28px;box-shadow:10px 10px 0 var(--dark);display:flex;flex-direction:column}
+.card img{aspect-ratio:3/2;border-radius:16px}.card h3{font-size:26px;font-weight:400;margin-top:20px}.card .mute{margin-top:4px;font-size:15px}.card p{font-size:15px}.card .btn{align-self:flex-start;margin-top:auto}.card .gap{flex:1;min-height:20px}
+.cta{padding-top:0;background:var(--soft)}.pbox{background:var(--dark);color:#fff;border-radius:28px;box-shadow:12px 12px 0 var(--blue);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center;max-width:1120px;margin:0 auto}.pbox p{color:#e8eaed}
+@media(max-width:900px){.hero,.pbox{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:minmax(0,1fr)}.tag{right:8px}}
+@media(max-width:520px){.four{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band hero" id="trang-chu"><div><h1>Đào tạo Khởi nghiệp và Đổi mới sáng tạo</h1><p>Năm khóa ngắn, học trên chính dự án của bạn.</p><div class="acts"><a class="btn" href="#khoa-hoc">Xem các khóa học</a><a class="btn alt" href="#danh-gia">Làm bài đánh giá</a></div></div><div class="ph"><img src="img/00-trang-chu.jpg" alt="Nhóm khởi nghiệp trao đổi quanh bàn làm việc" width="1536" height="1024"></div></section>
-<section class="band stage"><h2>Bạn đang ở giai đoạn nào?</h2><div class="chips" id="pick"></div></section>
-<section class="band" id="khoa-hoc"><h2 style="color:var(--navy)">Các khóa học</h2><div class="cards" id="crs"></div></section>
-<section class="band lst"><h2>Một bài học gồm ba phần</h2><div class="three"><div><h3><b>1</b>Nội dung</h3><p>Kiến thức chính, hình minh họa và ví dụ tình huống.</p></div><div><h3><b>2</b>Thực hành</h3><p>Các bước làm trên dự án của bạn, kèm biểu mẫu hoặc công cụ tính.</p></div><div><h3><b>3</b>Kiểm tra</h3><p>Một câu hỏi tình huống. Trả lời đúng để hoàn thành bài.</p></div></div></section>
-<section class="band cta"><div><h2>Chưa rõ nên học khóa nào?</h2><p>Sáu câu hỏi về những việc dự án đã làm, rồi nhận gợi ý khóa học phù hợp.</p></div><a class="btn" href="#danh-gia">Làm bài đánh giá</a></section>
+<section class="band hero" id="trang-chu"><div><h1><span>Đào tạo Khởi nghiệp</span> và Đổi mới sáng tạo</h1><p>Năm khóa ngắn theo từng giai đoạn của dự án. Học trực tuyến, làm bài tập trên chính dự án của bạn.</p><div class="acts"><a class="btn" href="#khoa-hoc">Xem các khóa học</a><a class="btn alt" href="#danh-gia">Làm bài đánh giá</a></div></div><div class="ph"><img src="img/00-trang-chu.jpg" alt="Nhóm khởi nghiệp trao đổi quanh bàn làm việc" width="1536" height="1024"><div class="tag t1"><b>5</b>khóa học</div><div class="tag t2"><b>16</b>bài học</div></div></section>
+<section class="band ctr"><h2>Học đúng việc dự án <span>đang cần</span></h2><div class="four"><div><h3>Học theo giai đoạn</h3><p>Mỗi khóa dành cho một giai đoạn, từ tìm khách hàng đến gọi vốn.</p><div class="n n1">5</div><p>khóa học</p></div><div><h3>Làm trên dự án thật</h3><p>Bài thực hành áp dụng ngay vào dự án của bạn.</p><div class="n n2">16</div><p>bài học</p></div><div><h3>Công cụ tính sẵn</h3><p>Runway, pha loãng cổ phần và LTV:CAC.</p><div class="n n3">3</div><p>công cụ tính</p></div><div><h3>Biểu mẫu dùng ngay</h3><p>Sao chép vào Word hoặc Google Docs để điền.</p><div class="n n4">4</div><p>biểu mẫu</p></div></div></section>
+<section class="band ctr" style="padding-top:0"><h2>Bạn đang ở giai đoạn nào?</h2><div class="chips" id="pick"></div></section>
+<section class="band ctr lst" id="khoa-hoc"><h2>Chọn khóa học <span>phù hợp</span> với dự án</h2><div class="cards" id="crs"></div></section>
+<section class="band cta"><div class="pbox"><div><h2>Chưa rõ nên học khóa nào?</h2><p>Sáu câu hỏi về những việc dự án đã làm, rồi nhận gợi ý khóa học phù hợp.</p></div><a class="btn" href="#danh-gia">Làm bài đánh giá</a></div></section>
 </main>
 
 <style>
@@ -57,7 +57,7 @@ header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:n
 <main id="test" class="band" hidden><div class="nar" id="tq"></div></main>
 
 <style>
-.chead{background:linear-gradient(120deg,var(--navy),var(--blue));color:#fff;padding:clamp(28px,4vw,52px) var(--w);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px clamp(28px,5vw,64px);align-items:center}.chead img{aspect-ratio:3/2;border-radius:20px}@media(max-width:760px){.chead{grid-template-columns:minmax(0,1fr)}}.chead a{color:#fff}.chead h1{margin-top:10px}.chead p{font-size:18px}.chead .bar{background:#46628c;max-width:420px}.chead .bar i{background:#fff}.chead .btn{background:var(--sun);color:var(--navy);border-color:var(--sun)}
+.chead{background:var(--paper);color:var(--ink);padding:clamp(28px,4vw,56px) var(--w);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);align-items:center;border-bottom:1px solid var(--line)}.chead img{aspect-ratio:3/2;border-radius:24px}@media(max-width:760px){.chead{grid-template-columns:minmax(0,1fr)}}.chead a{color:var(--blue)}.chead h1{margin-top:10px;font-size:clamp(32px,4.4vw,48px)}.chead p{font-size:18px;color:var(--mute)}.chead .bar{background:var(--line);max-width:420px}.chead .bar i{background:var(--blue)}.chead .btn{color:#fff}
 .path{list-style:none;margin:20px 0 0;padding:0}.path li{position:relative;padding:0 0 26px 62px}.path li::before{content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--line)}.path li:last-child::before{display:none}.path li>span{position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;border:2px solid var(--blue);background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:600}.path li.d>span{background:var(--blue);color:#fff}.path a{text-decoration:none;color:var(--ink);display:block;border:1px solid var(--line);border-radius:4px;padding:15px 20px}.path a:hover{border-color:var(--blue)}.path b{font-weight:600;font-size:18px;line-height:1.4}.path a p{margin-top:4px;color:var(--mute);font-size:15px}
 </style>
 <main id="course" hidden></main>
@@ -116,8 +116,8 @@ if(goal==2&&s<2)add(6,'Phù hợp với mục tiêu tăng khách trả tiền');
 return{s,L}};
 const node=(i,k,p)=>`<li class="${done(i)?'d':''}"><span>${k}</span><a href="#bai-${i+1}"><b>${LESSONS[i].t}</b><p>${p}${done(i)?'. Đã hoàn thành':''}</p></a></li>`;
 const IMG=['01-khach-hang','02-san-pham','03-doanh-thu','04-goi-von','05-doi-moi'];
-const home=()=>{$('pick').innerHTML=STAGES.map((s,k)=>`<a href="#khoa-${k+1}"><b>${k+1}</b>${s[2]}</a>`).join('')+'<a href="#danh-gia"><b>?</b>Tôi chưa rõ, giúp tôi chọn</a>';
-$('crs').innerHTML=STAGES.map((s,k)=>`<a class="card" href="#khoa-${k+1}"><img src="img/${IMG[k]}.jpg" alt="" width="1536" height="1024" loading="lazy"><div><h3>${s[0]}</h3><p class="mute">${byS[k].length} bài</p><p>${s[1]}</p><span>Vào khóa học</span></div></a>`).join('')};
+const home=()=>{$('pick').innerHTML=STAGES.map((s,k)=>`<a href="#khoa-${k+1}">${s[2]}</a>`).join('')+'<a href="#danh-gia">Tôi chưa rõ, giúp tôi chọn</a>';
+$('crs').innerHTML=STAGES.map((s,k)=>`<article class="card"><img src="img/${IMG[k]}.jpg" alt="" width="1536" height="1024" loading="lazy"><h3>${s[0]}</h3><p class="mute">${byS[k].length} bài</p><p>${s[1]}</p><div class="gap"></div><a class="btn" href="#khoa-${k+1}">Vào khóa học</a></article>`).join('')};
 const test=()=>{if(st.ok){const p=plan(st.a),s=STAGES[p.s];$('tq').innerHTML=`<p class="mute" style="margin:0">Khóa học đề xuất</p><h1>${s[0]}</h1><p>${s[1]}</p><div class="row"><a class="btn" href="#khoa-${p.s+1}">Vào khóa học</a><button type="button" class="lnk" data-re>Làm lại đánh giá</button></div>${p.L.length?`<h2 style="margin-top:44px">Bài nên học thêm</h2><ul class="path">${p.L.map((x,k)=>node(x[0],k+1,x[1])).join('')}</ul>`:''}`}
 else $('tq').innerHTML=`<div class="mute">Câu ${qi+1}/${Q.length}</div><div class="bar"><i style="width:${(qi+1)/Q.length*100}%"></i></div><h1 style="font-size:clamp(24px,3vw,32px);margin-top:26px">${Q[qi][0]}</h1><div class="opt">${Q[qi][1].map((x,i)=>`<button type="button" data-o="${i}" aria-pressed="${st.a[qi]===i}">${x}</button>`).join('')}</div>${qi?'<button type="button" class="lnk" data-back>Quay lại câu trước</button>':''}`};
 $('tq').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.o){st.a[qi]=+b.dataset.o;if(qi<Q.length-1)qi++;else st.ok=true}else if('back'in b.dataset)qi--;else{st.a=[];st.ok=false;qi=0}test();save();scrollTo(0,0);$('tq').querySelector('.opt button,.btn')?.focus({preventScroll:true})};
