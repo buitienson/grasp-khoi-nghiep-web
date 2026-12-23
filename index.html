@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đào tạo khởi nghiệp | GRASP Culture &amp; Creative Hub</title>
+<meta name="claude:search" content="Trang giới thiệu và học trực tuyến các khóa khởi nghiệp, đổi mới sáng tạo của GRASP. Khách chọn tình trạng của mình để vào trang khóa học tương ứng, hoặc làm bài đánh giá sáu câu. Mỗi khóa có lộ trình bài, mỗi bài gồm nội dung, thực hành và kiểm tra, kèm công cụ tính và biểu mẫu. Giao diện trắng, xanh đậm. Landing page, online course, academy, LMS.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d2229;--mute:#59616b;--line:#d9dcdf;--soft:#f5f5f4;--blue:#14386b;--w:max(4vw,16px,calc((100vw - 1160px)/2))}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.25;margin:0;font-weight:600}h1{font-size:clamp(30px,4vw,42px)}h2{font-size:clamp(24px,2.6vw,30px)}h3{font-size:18px}
+p{margin:12px 0 0;max-width:68ch}a{color:var(--blue)}.mute{color:var(--mute)}[hidden]{display:none!important}
+button,.btn{font-family:inherit;font-weight:500;font-size:16px;line-height:1.3;min-height:46px;padding:11px 20px;border:1px solid var(--blue);border-radius:3px;background:var(--blue);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.alt{background:#fff;color:var(--blue)}:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+.band{padding:clamp(40px,5vw,68px) var(--w)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:0 var(--w);display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
+header>a{font-weight:600;font-size:21px;color:var(--blue);text-decoration:none;margin-right:auto;padding:12px 0}header>a small{font-weight:500;font-size:14px;color:var(--mute);margin-left:6px}
+header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:none;padding:16px 0;font-size:15px;border-bottom:3px solid transparent;margin-bottom:-1px}header nav a[aria-current]{border-color:var(--blue);color:var(--blue);font-weight:500}
+@media(max-width:640px){header{position:static}header>a{width:100%;padding-bottom:0}header nav{width:100%;justify-content:space-between;gap:10px}header nav a{padding:10px 0}}
+</style>
+<header><a href="#trang-chu">GRASP <small>Culture &amp; Creative Hub</small></a><nav id="nav"><a href="#trang-chu">Trang chủ</a><a href="#khoa-hoc">Khóa học</a><a href="#cong-cu">Công cụ</a><a href="#bieu-mau">Biểu mẫu</a></nav></header>
+
+<main id="home">
+<style>
+.top{background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.top p{font-size:18px}.pick{background:#fff;color:var(--ink);border-radius:4px;padding:24px 24px 10px}.pick h2{font-size:20px;margin-bottom:10px}
+.pick a,.go{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none}.pick a{padding:13px 0;border-top:1px solid var(--line);color:var(--ink);font-weight:500;line-height:1.4}.pick a::after,.go::after{content:"";width:9px;height:9px;border:solid var(--blue);border-width:2px 2px 0 0;transform:rotate(45deg);flex:none;margin-right:4px}.pick a:hover{color:var(--blue)}.pick a:last-child{color:var(--blue)}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band top" id="trang-chu"><div><h1>Đào tạo Khởi nghiệp và Đổi mới sáng tạo</h1><p>Năm khóa học ngắn, mỗi khóa dành cho một giai đoạn của dự án. Học trực tuyến, làm bài tập trên chính dự án của bạn.</p></div><div class="pick"><h2>Bạn đang ở giai đoạn nào?</h2><div id="pick"></div></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:20px clamp(28px,5vw,72px)}
+.crs{border-top:1px solid var(--line);padding:26px 0}.crs:last-child{border-bottom:1px solid var(--line)}.crs h3{font-size:20px}.crs h3 a{text-decoration:none}.crs ol{margin:0;padding-left:1.3em}.crs li{padding:3px 0}#crs{margin-top:28px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="khoa-hoc"><h2>Các khóa học</h2><div id="crs"></div></section>
+
+<style>.how{background:var(--soft)}.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px 48px;margin-top:22px}.three p{margin-top:6px}</style>
+<section class="band how"><h2>Một bài học gồm ba phần</h2><div class="three"><div><h3>Nội dung</h3><p>Kiến thức chính, hình minh họa và ví dụ tình huống.</p></div><div><h3>Thực hành</h3><p>Các bước làm trên dự án của bạn, kèm biểu mẫu hoặc công cụ tính.</p></div><div><h3>Kiểm tra</h3><p>Một câu hỏi tình huống. Trả lời đúng để hoàn thành bài.</p></div></div></section>
+
+<section class="band two"><div><h2>Chưa rõ nên học khóa nào?</h2></div><div><p style="margin-top:0">Bài đánh giá sáu câu sẽ đề xuất khóa học chính và các bài cần bổ sung, dựa trên những việc dự án đã làm được.</p><p style="margin-top:20px"><a class="btn" href="#danh-gia">Làm bài đánh giá</a></p></div></section>
+</main>
+
+<style>
+.nar{max-width:760px;margin:auto}.bar{height:8px;border-radius:4px;background:#e3e5e8;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;background:var(--blue)}
+.opt{display:grid;gap:10px;margin:22px 0}.opt button{background:#fff;color:var(--ink);border-color:#a9afb6;min-height:56px;font-weight:400;text-align:left}.opt button:hover{border-color:var(--blue);background:#f1f4f9}.opt [aria-pressed=true]{border:2px solid var(--blue);background:#e9eef6}.opt .ok{border:2px solid #22713f;background:#eaf5ee}.opt .no{border:2px solid #a3201a;background:#fbeeed}
+.lnk{background:none;border:0;color:var(--blue);padding-inline:0;text-decoration:underline}.row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:26px}
+</style>
+<main id="test" class="band" hidden><div class="nar" id="tq"></div></main>
+
+<style>
+.chead{background:var(--blue);color:#fff;padding:clamp(28px,4vw,52px) var(--w)}.chead a{color:#fff}.chead h1{margin-top:10px}.chead p{font-size:18px}.chead .bar{background:#46628c;max-width:420px}.chead .bar i{background:#fff}.chead .btn{background:#fff;color:var(--blue);border-color:#fff}
+.path{list-style:none;margin:20px 0 0;padding:0}.path li{position:relative;padding:0 0 26px 62px}.path li::before{content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--line)}.path li:last-child::before{display:none}.path li>span{position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;border:2px solid var(--blue);background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:600}.path li.d>span{background:var(--blue);color:#fff}.path a{text-decoration:none;color:var(--ink);display:block;border:1px solid var(--line);border-radius:4px;padding:15px 20px}.path a:hover{border-color:var(--blue)}.path b{font-weight:600;font-size:18px;line-height:1.4}.path a p{margin-top:4px;color:var(--mute);font-size:15px}
+</style>
+<main id="course" hidden></main>
+
+<style>
+#lesson h1{font-size:clamp(26px,3.4vw,36px);margin-top:18px}#lesson h2{font-size:21px;margin-top:34px}#lesson p{font-size:17px}
+.crumb{display:flex;justify-content:space-between;gap:16px;font-size:15px}.tab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:24px 0 28px;border-bottom:1px solid var(--line)}.tab button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--mute);justify-content:center;padding-inline:4px;margin-bottom:-1px}.tab [aria-selected=true]{color:var(--blue);border-color:var(--blue);font-weight:600}
+.fig{border:1px solid var(--line);border-radius:4px;padding:20px 22px;margin:26px 0 0}.fig b{font-weight:600}.fig figcaption{margin-top:16px;color:var(--mute);font-size:15px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin-top:14px}.cmp div{background:var(--soft);border-radius:4px;padding:15px 16px;line-height:1.5}.cmp div:last-child{background:#e2eaf5}.cmp span{display:block;font-weight:600;margin-bottom:4px}
+.flow{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 26px}.flow li{flex:1 1 135px;position:relative;background:var(--soft);border-radius:4px;padding:14px;font-weight:500;font-size:15px;line-height:1.45}.flow li:last-child{background:var(--blue);color:#fff}.flow li+li::before{content:"";position:absolute;left:-19px;top:50%;width:9px;height:9px;margin-top:-5px;border:solid var(--blue);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.bars{margin-top:14px;display:grid;gap:12px}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:15px}.bars i{grid-column:1/-1;height:20px;background:var(--blue);border-radius:2px;min-width:3px}.bars strong{font-weight:600}
+.stp{list-style:none;counter-reset:s;margin:14px 0 0;padding:0}.stp li{counter-increment:s;position:relative;padding:4px 0 18px 48px;font-size:17px}.stp li::before{content:counter(s);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:#e2eaf5;color:var(--blue);display:grid;place-items:center;font-weight:600;font-size:15px}
+.box{background:var(--soft);border-radius:4px;padding:20px 22px;margin-top:20px}.box p:first-child{margin-top:0}
+@media(max-width:600px){.flow{flex-direction:column;gap:22px}.flow li{flex:none}.flow li+li::before{left:50%;top:-17px;margin:0 0 0 -5px;transform:rotate(135deg)}}
+</style>
+<main id="view" class="band" hidden><article class="nar" id="lesson"></article></main>
+
+<style>
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:30px}.tools form{border:1px solid var(--line);border-radius:3px;padding:22px;display:flex;flex-direction:column}.tools label{font-size:15px;margin-top:14px}.tools input{display:block;width:100%;min-height:46px;margin-top:5px;padding:10px 12px;font:inherit;font-size:16px;border:1px solid #a9afb6;border-radius:3px;background:#fff;color:var(--ink)}
+form.hl,#tp article.hl{outline:2px solid var(--blue);outline-offset:6px;transition:outline-color .4s}
+output{display:block;margin-top:auto;padding-top:20px}output b{display:block;font-size:28px;font-weight:600;line-height:1.3;color:var(--blue)}
+</style>
+<main id="tools" class="band" hidden><h1>Công cụ tính</h1><p class="mute">Nhập số liệu của dự án. Các số có sẵn là ví dụ.</p><div class="tools">
+<form id="f1"><h3>Runway</h3><p class="mute">Số tháng hoạt động với tiền mặt hiện có.</p><label>Tiền mặt hiện có (triệu đồng)<input id="cash" type="number" min="0" value="1200"></label><label>Doanh thu mỗi tháng (triệu đồng)<input id="rev" type="number" min="0" value="60"></label><label>Chi phí mỗi tháng (triệu đồng)<input id="cost" type="number" min="0" value="180"></label><output id="o1"></output></form>
+<form id="f2"><h3>Pha loãng cổ phần</h3><p class="mute">Tỷ lệ sở hữu còn lại sau một vòng vốn.</p><label>Định giá trước vốn (triệu đồng)<input id="pre" type="number" min="0" value="20000"></label><label>Số vốn gọi (triệu đồng)<input id="inv" type="number" min="0" value="5000"></label><label>Tỷ lệ đang sở hữu (%)<input id="own" type="number" min="0" max="100" value="60"></label><label>Quỹ cổ phần nhân viên mới, tính sau vốn (%)<input id="pool" type="number" min="0" max="100" value="10"></label><output id="o2"></output></form>
+<form id="f3"><h3>LTV:CAC</h3><p class="mute">Giá trị vòng đời khách so với chi phí có khách.</p><label>Doanh thu mỗi khách mỗi tháng (nghìn đồng)<input id="arpu" type="number" min="0" value="300"></label><label>Biên lợi nhuận gộp (%)<input id="gm" type="number" min="0" max="100" value="70"></label><label>Tỷ lệ khách rời bỏ mỗi tháng (%)<input id="churn" type="number" min="0" max="100" value="5"></label><label>Chi phí có một khách mới (nghìn đồng)<input id="cac" type="number" min="0" value="1200"></label><output id="o3"></output></form></div></main>
+
+<style>#forms article{border-top:1px solid var(--line);padding:30px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px 40px}#forms article button{margin-top:14px}#tp{margin-top:30px}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--soft);border:1px solid var(--line);border-radius:3px;padding:22px}@media(max-width:760px){#forms article{grid-template-columns:minmax(0,1fr)}}</style>
+<main id="forms" class="band" hidden><h1>Biểu mẫu</h1><p class="mute">Sao chép nội dung vào Word hoặc Google Docs để điền.</p><div id="tp"></div></main>
+
+<style>footer{border-top:1px solid var(--line);padding:26px var(--w);display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;font-size:15px;color:var(--mute)}</style>
+<footer><span>© 2026 Trung tâm công nghiệp văn hoá và Giáo dục sáng tạo GRASP<br>GRASP Culture &amp; Creative Hub</span><span>Các ví dụ trong bài là tình huống giả định.</span></footer>
+
+<script src="lessons.js"></script><script src="templates.js"></script>
+<script>{
+const $=i=>document.getElementById(i),n=i=>Math.max(0,+$(i).value||0),f=(x,d=1)=>x.toLocaleString('vi-VN',{maximumFractionDigits:d});
+// Bài đánh giá: [câu hỏi, các lựa chọn]
+const Q=[['Bạn tham gia với vai trò nào?',['Nhóm hoặc cá nhân khởi nghiệp','Nhà nghiên cứu có công nghệ hoặc kết quả nghiên cứu','Doanh nghiệp hoặc tổ chức muốn đổi mới']],
+['Dự án đã phỏng vấn bao nhiêu khách hàng tiềm năng?',['Chưa có','Dưới 10 người','Từ 10 người trở lên']],
+['Sản phẩm đang ở mức nào?',['Mới là ý tưởng','Có bản thử, chưa ai dùng thường xuyên','Đã có người dùng ngoài nhóm và người quen']],
+['Dự án đã có doanh thu chưa?',['Chưa có','Có một vài khách trả tiền, chưa đều','Có doanh thu đều hằng tháng']],
+['Khách hàng có quay lại không?',['Chưa có khách hoặc chưa đo','Đã đo, còn biến động nhiều','Ổn định qua nhiều tháng']],
+['Mục tiêu chính trong sáu tháng tới là gì?',['Hiểu khách hàng và chọn bài toán','Hoàn thành sản phẩm đầu tiên','Tăng số khách trả tiền','Gọi vốn']]];
+const byS=STAGES.map((_,k)=>LESSONS.map((l,i)=>i).filter(i=>LESSONS[i].s==k));
+let st={a:[],done:[],ok:false},qi=0,tab=0,cur=-1;const KEY='grasp-khoa-hoc',full=()=>Q.every((_,i)=>Number.isInteger(st.a[i])),done=i=>st.done.includes(i);
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.a)&&Array.isArray(x.done)){st={a:x.a,done:x.done,ok:x.ok};if(st.ok===undefined)st.ok=full()}}catch{}
+const F=['cash','rev','cost','pre','inv','own','pool','arpu','gm','churn','cac'],hot=window.claude?.hot;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}hot?.snapshot?.(()=>({st,qi,tab,cur,f:F.map(i=>$(i).value)}))};
+// Đề xuất: khóa chính theo việc đã làm được, thêm bài bổ sung theo vai trò và mục tiêu
+const plan=([r,iv,pr,pay,ret,goal])=>{const s=pay==2&&ret==2?3:pr==2||pay>0?2:pr==1||iv==2?1:0,L=[],add=(i,w)=>L.push([i,w]);
+if(s>0&&iv<2)add(1,'Bổ sung vì chưa phỏng vấn đủ 10 khách hàng');
+if(r==1){add(13,'Dành cho nhà nghiên cứu');add(14,'Nên học trước khi công bố kết quả')}
+if(r==2){add(12,'Dành cho doanh nghiệp, tổ chức');add(15,'Dành cho doanh nghiệp, tổ chức')}
+if(goal==3&&s<3)add(9,'Phù hợp với mục tiêu gọi vốn');
+if(goal==2&&s<2)add(6,'Phù hợp với mục tiêu tăng khách trả tiền');
+return{s,L}};
+const node=(i,k,p)=>`<li class="${done(i)?'d':''}"><span>${k}</span><a href="#bai-${i+1}"><b>${LESSONS[i].t}</b><p>${p}${done(i)?'. Đã hoàn thành':''}</p></a></li>`;
+const home=()=>{$('pick').innerHTML=STAGES.map((s,k)=>`<a href="#khoa-${k+1}">${s[2]}</a>`).join('')+'<a href="#danh-gia">Tôi chưa rõ, giúp tôi chọn</a>';
+$('crs').innerHTML=STAGES.map((s,k)=>`<article class="crs two"><div><h3><a href="#khoa-${k+1}">${s[0]}</a></h3><p class="mute">${byS[k].length} bài</p></div><div><p style="margin:0 0 10px">${s[1]}</p><ol>${byS[k].map(i=>`<li>${LESSONS[i].t}</li>`).join('')}</ol><p><a href="#khoa-${k+1}">Vào khóa học</a></p></div></article>`).join('')};
+const test=()=>{if(st.ok){const p=plan(st.a),s=STAGES[p.s];$('tq').innerHTML=`<p class="mute" style="margin:0">Khóa học đề xuất</p><h1>${s[0]}</h1><p>${s[1]}</p><div class="row"><a class="btn" href="#khoa-${p.s+1}">Vào khóa học</a><button type="button" class="lnk" data-re>Làm lại đánh giá</button></div>${p.L.length?`<h2 style="margin-top:44px">Bài nên học thêm</h2><ul class="path">${p.L.map((x,k)=>node(x[0],k+1,x[1])).join('')}</ul>`:''}`}
+else $('tq').innerHTML=`<div class="mute">Câu ${qi+1}/${Q.length}</div><div class="bar"><i style="width:${(qi+1)/Q.length*100}%"></i></div><h1 style="font-size:clamp(24px,3vw,32px);margin-top:26px">${Q[qi][0]}</h1><div class="opt">${Q[qi][1].map((x,i)=>`<button type="button" data-o="${i}" aria-pressed="${st.a[qi]===i}">${x}</button>`).join('')}</div>${qi?'<button type="button" class="lnk" data-back>Quay lại câu trước</button>':''}`};
+$('tq').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.o){st.a[qi]=+b.dataset.o;if(qi<Q.length-1)qi++;else st.ok=true}else if('back'in b.dataset)qi--;else{st.a=[];st.ok=false;qi=0}test();save();scrollTo(0,0);$('tq').querySelector('.opt button,.btn')?.focus({preventScroll:true})};
+const course=k=>{const s=STAGES[k],L=byS[k],c=L.filter(done).length,nx=L.find(i=>!done(i))??L[0];
+$('course').innerHTML=`<div class="chead"><a href="#khoa-hoc">Các khóa học</a><h1>${s[0]}</h1><p>${s[1]}</p><p style="font-size:16px;margin-top:22px">Đã hoàn thành ${c}/${L.length} bài</p><div class="bar"><i style="width:${c/L.length*100}%"></i></div><p style="margin-top:22px"><a class="btn" href="#bai-${nx+1}">${c==L.length?'Học lại từ đầu':c?'Học tiếp':'Bắt đầu học'}</a></p></div><div class="band two"><div><h2>Dành cho ai</h2><p>${s[3]}</p></div><div><h2>Lộ trình bài học</h2><ol class="path">${L.map((i,n)=>node(i,n+1,'Kết quả: '+LESSONS[i].o.replace(/\.$/,''))).join('')}</ol>${k<4?`<p class="mute">Khóa tiếp theo: <a href="#khoa-${k+2}">${STAGES[k+1][0]}</a></p>`:''}</div></div>`};
+const fig=l=>{const[t,h,x]=l.v,m=t=='bars'?Math.max(...x.map(r=>r[1])):0;return`<figure class="fig"><b>${h}</b>${t=='cmp'?`<div class="cmp">${x.map(r=>`<div><span>${r[0]}</span>${r[1]}</div>`).join('')}</div>`:t=='flow'?`<ol class="flow">${x.map(r=>`<li>${r}</li>`).join('')}</ol>`:`<div class="bars">${x.map(r=>`<div>${r[0]}<strong>${r[2]}</strong><i style="width:${r[1]/m*100}%"></i></div>`).join('')}</div>`}<figcaption>Ví dụ: ${l.e}</figcaption></figure>`};
+const lesson=()=>{const i=cur,l=LESSONS[i],L=byS[l.s],k=L.indexOf(i),nx=L[k+1],T=['Nội dung','Thực hành','Kiểm tra'];
+const next=nx==null?`<a class="btn" href="#khoa-${l.s+1}">Xem kết quả khóa học</a>`:`<a class="btn" href="#bai-${nx+1}">Sang bài tiếp theo</a>`;
+const body=[()=>`<p style="margin-top:0"><b>Mục tiêu:</b> ${l.g}</p>${fig(l)}${l.b.map(x=>`<h2>${x[0]}</h2><p>${x[1]}</p>`).join('')}<div class="row"><button type="button" data-tab="1">Tiếp tục: Thực hành</button></div>`,
+()=>`<div class="box"><p><b>Bài tập:</b> ${l.x}</p><p><b>Kết quả cần có:</b> ${l.o}</p>${l.k?`<p><b>Tài liệu:</b> <a href="#${l.k[0]}">${l.k[1]}</a></p>`:''}</div><h2>Các bước thực hiện</h2><ol class="stp">${l.w.map(x=>`<li>${x}</li>`).join('')}</ol><h2>Lỗi thường gặp</h2><ul>${l.r.map(x=>`<li>${x}</li>`).join('')}</ul><div class="row"><button type="button" data-tab="2">Tiếp tục: Kiểm tra</button></div>`,
+()=>`<p style="margin-top:0;font-size:20px;font-weight:600">${l.q[0]}</p><div class="opt" id="chk">${l.q[1].map((x,n)=>`<button type="button" data-k="${n}"${done(i)&&n==l.q[2]?' class="ok"':''}>${x}</button>`).join('')}</div><p id="why" role="status">${done(i)?'Bài đã hoàn thành. '+l.q[3]:''}</p><div class="row" id="nx"${done(i)?'':' hidden'}>${next}</div>`][tab]();
+$('lesson').innerHTML=`<div class="crumb"><a href="#khoa-${l.s+1}">${STAGES[l.s][0]}</a><span class="mute">Bài ${k+1}/${L.length}</span></div><h1>${l.t}</h1><div class="tab" role="tablist">${T.map((x,n)=>`<button type="button" role="tab" aria-selected="${n==tab}" data-tab="${n}">${x}</button>`).join('')}</div><div role="tabpanel">${body}</div>`};
+$('lesson').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tab){tab=+b.dataset.tab;lesson();save();scrollTo(0,0);$('lesson').querySelector('[aria-selected=true]').focus({preventScroll:true});return}
+const l=LESSONS[cur],ok=b.dataset.k==l.q[2];for(const c of $('chk').children)c.className='';b.className=ok?'ok':'no';$('why').textContent=ok?'Đúng. '+l.q[3]:'Chưa đúng. Hãy chọn lại hoặc xem lại phần Nội dung.';if(ok){if(!done(cur))st.done=[...st.done,cur];$('nx').hidden=false;save()}};
+const V={home:'#trang-chu',test:'',course:'#khoa-hoc',view:'#khoa-hoc',tools:'#cong-cu',forms:'#bieu-mau'};
+const SUB={'cong-cu-runway':'f1','cong-cu-pha-loang':'f2','cong-cu-ltv':'f3'};
+const route=()=>{const h=location.hash.slice(1),m=/^(bai|khoa)-(\d+)$/.exec(h),x=m?m[2]-1:-1,fm=/^bieu-mau-(\d+)$/.exec(h),tg=SUB[h]?$(SUB[h]):fm?$('tp').children[fm[1]-1]:null,v=m?.[1]=='bai'&&LESSONS[x]?'view':m?.[1]=='khoa'&&STAGES[x]?'course':h=='cong-cu'||SUB[h]?'tools':h=='bieu-mau'||fm?'forms':h=='danh-gia'?'test':'home';
+for(const k in V)$(k).hidden=k!=v;const on=h=='khoa-hoc'?'#khoa-hoc':V[v];for(const a of $('nav').children)a.toggleAttribute('aria-current',a.hash==on);
+if(v=='view'){if(cur!=x){cur=x;tab=0}lesson()}if(v=='course')course(x);if(v=='test')test();
+if(tg){tg.scrollIntoView();tg.classList.add('hl');setTimeout(()=>tg.classList.remove('hl'),1600)}else if(v=='home'&&h=='khoa-hoc')$(h).scrollIntoView();else scrollTo(0,0)};
+addEventListener('hashchange',route);
+const calc=()=>{const b=n('cost')-n('rev');$('o1').innerHTML=b<=0?'<b>Không tiêu ròng</b>Doanh thu đủ bù chi phí.':`<b>${f(n('cash')/b)} tháng</b>Tiêu ròng ${f(b)} triệu đồng mỗi tháng.`;
+const post=n('pre')+n('inv'),iv=post?n('inv')/post*100:0,left=100-iv-n('pool');$('o2').innerHTML=!post||left<0||n('own')>100?'<b>Chưa tính được</b>Kiểm tra lại định giá và các tỷ lệ.':`<b>${f(n('own')*left/100)}%</b>Nhà đầu tư giữ ${f(iv)}%, định giá sau vốn ${f(post)} triệu đồng.`;
+const m=n('arpu')*n('gm')/100,c=n('churn')/100,q=n('cac');$('o3').innerHTML=!m||!c||!q?'<b>Chưa tính được</b>Mọi ô cần lớn hơn 0.':`<b>${f(m/c/q)} : 1</b>LTV ${f(m/c,0)} nghìn đồng, hoàn vốn sau ${f(q/m)} tháng.`};
+for(const i of['f1','f2','f3']){$(i).oninput=()=>{calc();save()};$(i).onsubmit=e=>e.preventDefault()}
+$('tp').innerHTML=FORMS.map((t,i)=>`<article><div><h2>${t[0]}</h2><button type="button" class="alt" data-t="${i}">Sao chép</button></div><pre>${t[1]}</pre></article>`).join('');
+$('tp').onclick=async e=>{const b=e.target.closest('[data-t]');if(!b)return;try{await navigator.clipboard.writeText(FORMS[b.dataset.t][1]);b.textContent='Đã sao chép'}catch{b.textContent='Hãy chọn và sao chép nội dung'}setTimeout(()=>b.textContent='Sao chép',2500)};
+const start=d=>{if(d?.st){st=d.st;qi=d.qi|0;tab=d.tab|0;cur=d.cur??-1}else qi=Math.min(st.a.length,Q.length-1);d?.f?.length==F.length&&d.f.forEach((v,i)=>$(F[i]).value=v);calc();home();save();route()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
