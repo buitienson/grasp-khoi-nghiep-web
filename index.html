@@ -2,20 +2,20 @@
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Đào tạo khởi nghiệp | GRASP Culture &amp; Creative Hub</title>
 <meta name="claude:search" content="Trang giới thiệu và học trực tuyến các khóa khởi nghiệp, đổi mới sáng tạo của GRASP. Khách chọn tình trạng của mình để vào trang khóa học tương ứng, hoặc làm bài đánh giá sáu câu. Mỗi khóa có lộ trình bài, mỗi bài gồm nội dung, thực hành và kiểm tra, kèm công cụ tính và biểu mẫu. Giao diện trắng, xanh đậm. Landing page, online course, academy, LMS.">
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#202124;--mute:#5f6368;--line:#dadce0;--soft:#e3f2fd;--blue:#2f7cf6;--navy:#14386b;--sun:#f9ab00;--sunsoft:#fef7e0;--red:#d93025;--green:#188038;--dark:#111;--toon:Bangers,Impact,sans-serif;--sky1:#7cc6e4;--sky2:#fff0cb;--cream:#fff8df;--paper:#fff;--focus:#e0a100;--w:max(4vw,16px,calc((100vw - 1160px)/2))}
+:root{color-scheme:light;--ink:#0c1f21;--mute:#4f5d5f;--line:#d6cfc7;--soft:#f9f7f5;--blue:#ed4746;--navy:#0c1f21;--sun:#ed4746;--sunsoft:#f9f7f5;--red:#ed4746;--green:#203a3d;--dark:#0c1f21;--teal:#203a3d;--paper:#f0ebe6;--focus:#ed4746;--serif:Newsreader,Georgia,serif;--w:max(4vw,16px,calc((100vw - 1160px)/2))}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
 html{overflow-x:clip}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.2;margin:0;font-weight:400}h3{font-weight:500}h1{font-size:clamp(30px,4vw,42px)}h2{font-size:clamp(24px,2.6vw,30px)}h3{font-size:18px}
 p{margin:12px 0 0;max-width:68ch}a{color:var(--blue)}.mute{color:var(--mute)}[hidden]{display:none!important}
-button,.btn{font-family:inherit;font-weight:500;font-size:16px;line-height:1.3;min-height:46px;padding:11px 20px;border:1px solid var(--blue);border-radius:999px;background:var(--blue);color:#fff;cursor:pointer;transition:transform .15s,background-color .15s;text-decoration:none;display:inline-flex;align-items:center}
-.alt{background:var(--paper);color:var(--blue)}button:hover,.btn:hover{transform:translateY(-1px)}button:active,.btn:active{transform:none}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+button,.btn{font-family:inherit;font-weight:500;font-size:16px;line-height:1.3;min-height:46px;padding:11px 20px;border:1px solid var(--blue);border-radius:4px;background:var(--blue);color:#fff;cursor:pointer;transition:transform .15s,background-color .15s;text-decoration:none;display:inline-flex;align-items:center}
+.alt{background:transparent;color:var(--ink);border-color:var(--ink)}button:hover,.btn:hover{transform:translateY(-1px)}.btn:not(.alt):hover{background:#d93a39}button:active,.btn:active{transform:none}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .band{padding:clamp(40px,5vw,68px) var(--w)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:0 var(--w);display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);padding:0 var(--w);display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
 header>a{font-weight:600;font-size:21px;color:var(--ink);text-decoration:none;margin-right:auto;padding:12px 0}header>a small{font-weight:500;font-size:14px;color:var(--mute);margin-left:6px}
 header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:none;padding:16px 0;font-size:15px;border-bottom:3px solid transparent;margin-bottom:-1px}header nav a[aria-current]{border-color:var(--blue);color:var(--blue);font-weight:500}
 @media(max-width:640px){header{position:static}header>a{width:100%;padding-bottom:0}header nav{width:100%;justify-content:space-between;gap:10px}header nav a{padding:10px 0}}
@@ -24,44 +24,28 @@ header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:n
 
 <main id="home">
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;padding-top:clamp(36px,5vw,72px)}
-.hero h1{font-size:clamp(36px,4.6vw,56px);line-height:1.15;overflow-wrap:break-word}.hero h1 span,.ctr h2 span{color:var(--blue)}
-.hero p{font-size:18px;color:var(--mute)}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.ph{position:relative}.ph img,.card img,.chead img{display:block;width:100%;height:auto;object-fit:cover;background:var(--soft)}.ph img{aspect-ratio:4/3;border-radius:24px}
-.tag{position:absolute;right:-12px;background:var(--paper);border:1px solid var(--ink);border-radius:14px;padding:8px 16px;line-height:1.25;text-align:center;font-size:12px}.tag b{display:block;font-size:24px;font-weight:500}
-.tag.t1{bottom:96px}.tag.t1 b{color:var(--blue)}.tag.t2{bottom:24px}.tag.t2 b{color:var(--green)}
-.ctr{text-align:center}.ctr h2{font-size:clamp(28px,3.6vw,44px);max-width:30ch;margin:0 auto}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px auto 0;max-width:980px}
-.chips a{padding:12px 22px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;line-height:1.35;transition:border-color .15s,background-color .15s}.chips a:hover{border-color:var(--blue);background:var(--soft)}
-.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 48px;margin-top:48px;text-align:left}.four h3{font-size:24px;font-weight:400}.four p{font-size:15px;margin-top:10px}
-.four .n{font-size:clamp(40px,4.4vw,56px);line-height:1;margin-top:28px}.n1{color:var(--red)}.n2{color:var(--blue)}.n3{color:var(--sun)}.n4{color:var(--green)}
-.lst{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin:44px auto 0;max-width:1120px;text-align:left}
-.card{background:var(--paper);border-radius:28px;padding:28px;box-shadow:10px 10px 0 var(--dark);display:flex;flex-direction:column}
-.card img{aspect-ratio:3/2;border-radius:16px}.card h3{font-size:26px;font-weight:400;margin-top:20px}.card .mute{margin-top:4px;font-size:15px}.card p{font-size:15px}.card .btn{align-self:flex-start;margin-top:auto}.card .gap{flex:1;min-height:20px}
-.cta{padding-top:0;background:var(--soft)}.pbox{background:var(--dark);color:#fff;border-radius:28px;box-shadow:12px 12px 0 var(--blue);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center;max-width:1120px;margin:0 auto}.pbox p{color:#e8eaed}
-@media(max-width:900px){.hero,.pbox{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:minmax(0,1fr)}.tag{right:8px}}
-@media(max-width:520px){.four{grid-template-columns:minmax(0,1fr)}}
+.dsp{font-weight:400;text-transform:uppercase;letter-spacing:-.03em;line-height:1.1;overflow-wrap:break-word}
+.dsp em{display:block;font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-.02em}
+.hero{padding-top:clamp(48px,7vw,104px)}.hero h1{font-size:clamp(44px,7.2vw,96px)}
+.hero p{font-size:18px;color:var(--mute);max-width:46ch;margin-top:24px}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;padding-top:0}
+.card{color:var(--ink);text-decoration:none;display:block}.card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:var(--soft);transition:transform .3s}
+.card:hover img{transform:scale(1.02)}.card h3{font-size:18px;font-weight:500;margin-top:14px;line-height:1.35}.card p{font-size:15px;color:var(--mute);margin-top:4px}
+.dark{background:var(--dark);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.dark h2,.lst h2{font-size:clamp(36px,4.4vw,56px)}.dark p{color:#c9d3d3}.dark img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;margin-top:40px}.nums b{display:block;font-size:clamp(40px,4.4vw,56px);font-weight:500;letter-spacing:-.03em;line-height:1}.nums span{display:block;margin-top:8px;color:#c9d3d3;font-size:15px}
+.lst{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px clamp(32px,5vw,80px)}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}.rows a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:clamp(18px,1.6vw,22px);line-height:1.35}
+.rows a::after{content:"";flex:none;width:10px;height:10px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}.rows a:hover{color:var(--blue)}
+.quote{background:var(--dark);color:#fff;text-align:center}.quote h2{font-size:clamp(28px,3.2vw,40px);font-weight:400;max-width:28ch;margin:0 auto;line-height:1.25}.quote p{color:#c9d3d3;margin:16px auto 0}.quote .btn{margin-top:28px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.dark,.lst{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="band hero" id="trang-chu"><div><h1><span>Đào tạo Khởi nghiệp</span> và Đổi mới sáng tạo</h1><p>Năm khóa ngắn theo từng giai đoạn của dự án. Học trực tuyến, làm bài tập trên chính dự án của bạn.</p><div class="acts"><a class="btn" href="#khoa-hoc">Xem các khóa học</a><a class="btn alt" href="#danh-gia">Làm bài đánh giá</a></div></div><div class="ph"><img src="img/00-trang-chu.jpg" alt="Học viên thảo luận kế hoạch khởi nghiệp trong lớp học" width="1536" height="1024"><div class="tag t1"><b>5</b>khóa học</div><div class="tag t2"><b>16</b>bài học</div></div></section>
-<section class="band ctr"><h2>Học đúng việc dự án <span>đang cần</span></h2><div class="four"><div><h3>Học theo giai đoạn</h3><p>Mỗi khóa dành cho một giai đoạn, từ tìm khách hàng đến gọi vốn.</p><div class="n n1">5</div><p>khóa học</p></div><div><h3>Làm trên dự án thật</h3><p>Bài thực hành áp dụng ngay vào dự án của bạn.</p><div class="n n2">16</div><p>bài học</p></div><div><h3>Công cụ tính sẵn</h3><p>Runway, pha loãng cổ phần và LTV:CAC.</p><div class="n n3">3</div><p>công cụ tính</p></div><div><h3>Biểu mẫu dùng ngay</h3><p>Sao chép vào Word hoặc Google Docs để điền.</p><div class="n n4">4</div><p>biểu mẫu</p></div></div></section>
-<style>
-.road{padding-bottom:clamp(40px,5vw,68px)}.road .ctr{padding-bottom:24px}
-.rd.live{height:340vh}.rd-st{position:relative;margin:0 var(--w);border-radius:28px;overflow:hidden;background:linear-gradient(180deg,var(--sky1),var(--sky2));box-shadow:10px 10px 0 var(--dark);min-height:420px}
-.rd.live .rd-st{position:sticky;top:64px;height:min(76vh,640px)}
-#rdc{position:absolute;inset:0;width:100%;height:100%;display:block}
-.rd-card{position:relative;z-index:1;margin:16px;max-width:360px;background:var(--cream);border:2px solid var(--ink);border-radius:14px;padding:14px 18px 16px}
-.rd-card small{font-size:14px;color:var(--mute)}.rd-card h3{font:400 30px/1.05 var(--toon);margin-top:2px}.rd-card p{font-size:15px;margin-top:6px}.rd-card .btn{min-height:40px;padding:8px 18px;margin-top:12px;font-size:15px}
-.rd-stops{position:relative;z-index:1;list-style:none;margin:0;padding:0 16px 16px;display:flex;flex-wrap:wrap;gap:8px}
-.rd.live .rd-stops{position:absolute;left:0;right:0;bottom:0}
-.rd-stops button{min-height:40px;padding:6px 14px;border:2px solid var(--ink);border-radius:22px;background:var(--cream);color:var(--ink);font-size:14px;font-weight:500}
-.rd-stops button[aria-current=step]{background:var(--ink);color:var(--cream)}.rd-stops button:hover{transform:none;background:var(--sun)}
-.rd-stops b{font-weight:600;margin-right:6px}
-@media(max-width:640px){.rd-card{max-width:none;margin:10px}.rd-card h3{font-size:24px}.rd-stops button span{display:none}.rd-stops b{margin:0}.rd-stops{gap:6px;padding:0 10px 10px}}
-</style>
-<section class="road"><div class="band ctr"><h2>Từ ý tưởng tới <span>tăng trưởng</span></h2><p style="margin:12px auto 0">Cuộn xuống để đi cùng nhà sáng lập qua bảy chặng.</p></div>
-<div class="rd" id="rd"><div class="rd-st"><canvas id="rdc" aria-hidden="true"></canvas><div class="rd-card" id="rdcard" aria-live="polite"></div><ol class="rd-stops" id="rdstops" aria-label="Các chặng"></ol></div></div></section>
-<section class="band ctr lst" id="khoa-hoc"><h2>Chọn khóa học <span>phù hợp</span> với dự án</h2><div class="cards" id="crs"></div></section>
-<section class="band cta"><div class="pbox"><div><h2>Chưa rõ nên học khóa nào?</h2><p>Sáu câu hỏi về những việc dự án đã làm, rồi nhận gợi ý khóa học phù hợp.</p></div><a class="btn" href="#danh-gia">Làm bài đánh giá</a></div></section>
+<section class="band hero" id="trang-chu"><h1 class="dsp">Đào tạo khởi nghiệp<em>—và đổi mới sáng tạo</em></h1><p>Năm khóa ngắn theo từng giai đoạn của dự án. Học trực tuyến, làm bài tập trên chính dự án của bạn.</p><div class="acts"><a class="btn" href="#khoa-hoc">Xem các khóa học</a><a class="btn alt" href="#danh-gia">Làm bài đánh giá</a></div></section>
+<section class="band cards" id="khoa-hoc" aria-label="Các khóa học"></section>
+<section class="band dark"><div><h2 class="dsp">Học trên<em>—chính dự án của bạn</em></h2><p>Mỗi bài gồm nội dung, thực hành và một câu hỏi tình huống. Công cụ tính và biểu mẫu dùng ngay trong bài.</p><div class="nums"><div><b>5</b><span>khóa học theo giai đoạn</span></div><div><b>16</b><span>bài học trực tuyến</span></div><div><b>3</b><span>công cụ tính</span></div><div><b>4</b><span>biểu mẫu</span></div></div></div><img src="img/00-trang-chu.jpg" alt="Học viên thảo luận kế hoạch khởi nghiệp trong lớp học" width="1536" height="1024" loading="lazy"></section>
+<section class="band lst"><h2 class="dsp">Chọn theo<em>—giai đoạn</em></h2><ul class="rows" id="pick"></ul></section>
+<section class="band quote"><h2>Chưa rõ nên học khóa nào?</h2><p>Sáu câu hỏi về những việc dự án đã làm, rồi nhận gợi ý khóa học phù hợp.</p><a class="btn" href="#danh-gia">Làm bài đánh giá</a></section>
 </main>
 
 <style>
@@ -72,7 +56,7 @@ header nav{display:flex;gap:24px}header nav a{color:var(--ink);text-decoration:n
 <main id="test" class="band" hidden><div class="nar" id="tq"></div></main>
 
 <style>
-.chead{background:var(--paper);color:var(--ink);padding:clamp(28px,4vw,56px) var(--w);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);align-items:center;border-bottom:1px solid var(--line)}.chead img{aspect-ratio:3/2;border-radius:24px}@media(max-width:760px){.chead{grid-template-columns:minmax(0,1fr)}}.chead a{color:var(--blue)}.chead h1{margin-top:10px;font-size:clamp(32px,4.4vw,48px)}.chead p{font-size:18px;color:var(--mute)}.chead .bar{background:var(--line);max-width:420px}.chead .bar i{background:var(--blue)}.chead .btn{color:#fff}
+.chead{background:var(--paper);color:var(--ink);padding:clamp(28px,4vw,56px) var(--w);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);align-items:center;border-bottom:1px solid var(--line)}.chead img{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:3/2;border-radius:8px}@media(max-width:760px){.chead{grid-template-columns:minmax(0,1fr)}}.chead a{color:var(--blue)}.chead h1{margin-top:10px;font-size:clamp(32px,4.4vw,48px)}.chead p{font-size:18px;color:var(--mute)}.chead .bar{background:var(--line);max-width:420px}.chead .bar i{background:var(--blue)}.chead .btn{color:#fff}
 .path{list-style:none;margin:20px 0 0;padding:0}.path li{position:relative;padding:0 0 26px 62px}.path li::before{content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--line)}.path li:last-child::before{display:none}.path li>span{position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;border:2px solid var(--blue);background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:600}.path li.d>span{background:var(--blue);color:#fff}.path a{text-decoration:none;color:var(--ink);display:block;border:1px solid var(--line);border-radius:4px;padding:15px 20px}.path a:hover{border-color:var(--blue)}.path b{font-weight:600;font-size:18px;line-height:1.4}.path a p{margin-top:4px;color:var(--mute);font-size:15px}
 </style>
 <main id="course" hidden></main>
@@ -131,17 +115,8 @@ if(goal==2&&s<2)add(6,'Phù hợp với mục tiêu tăng khách trả tiền');
 return{s,L}};
 const node=(i,k,p)=>`<li class="${done(i)?'d':''}"><span>${k}</span><a href="#bai-${i+1}"><b>${LESSONS[i].t}</b><p>${p}${done(i)?'. Đã hoàn thành':''}</p></a></li>`;
 const IMG=['01-khach-hang','02-san-pham','03-doanh-thu','04-goi-von','05-doi-moi'];
-const STOPS=[['Ý tưởng','Bắt đầu từ một vấn đề bạn muốn giải quyết. Chưa rõ nên học gì thì làm bài đánh giá.','#danh-gia','Làm bài đánh giá'],...STAGES.map((s,k)=>[s[0],s[1],'#khoa-'+(k+1),'Vào khóa học']),['Tăng trưởng','Doanh nghiệp lớn mạnh và bền vững. Kỳ lân là giấc mơ chung của nhà sáng lập.','#khoa-hoc','Xem các khóa học']];
-const road=()=>{let cur=-1;if(LESSONS.some((l,i)=>done(i))){const k=STAGES.findIndex((s,k)=>byS[k].some(i=>!done(i)));cur=k<0?6:k+1}
-const on=i=>{const s=STOPS[i];$('rdcard').innerHTML=`<small>Chặng ${i+1}/7${i==cur?', bạn đang ở đây':''}</small><h3>${s[0]}</h3><p>${s[1]}</p><a class="btn" href="${s[2]}">${s[3]}</a>`};
-window.ROAD={stops:STOPS,current:cur,onStation:i=>{on(i);[...$('rdstops').children].forEach((li,j)=>j==i?li.firstChild.setAttribute('aria-current','step'):li.firstChild.removeAttribute('aria-current'))}};
-$('rdstops').innerHTML=STOPS.map((s,i)=>`<li><button type="button" data-i="${i}"><b>${i+1}</b><span>${s[0]}</span></button></li>`).join('');
-$('rdstops').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;window.roadGo?roadGo(i):ROAD.onStation(i)};
-ROAD.onStation(cur>=0?cur:0);
-if(!road.io){road.io=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;road.io.disconnect();const add=(src,ok)=>{const t=document.createElement('script');t.src=src;t.onload=ok;document.head.append(t)};
-add('https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js',()=>add('road.js',()=>{try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('rd').classList.add('live');startRoad()}catch(err){console.error(err);$('rd').classList.remove('live')}}))},{rootMargin:'600px'});road.io.observe($('rd'))}};
-const home=()=>{road();
-$('crs').innerHTML=STAGES.map((s,k)=>`<article class="card"><img src="img/${IMG[k]}.jpg" alt="" width="1536" height="1024" loading="lazy"><h3>${s[0]}</h3><p class="mute">${byS[k].length} bài</p><p>${s[1]}</p><div class="gap"></div><a class="btn" href="#khoa-${k+1}">Vào khóa học</a></article>`).join('')};
+const home=()=>{$('pick').innerHTML=STAGES.map((s,k)=>`<li><a href="#khoa-${k+1}">${s[2]}</a></li>`).join('')+'<li><a href="#danh-gia">Tôi chưa rõ, giúp tôi chọn</a></li>';
+$('khoa-hoc').innerHTML=STAGES.map((s,k)=>`<a class="card" href="#khoa-${k+1}"><img src="img/${IMG[k]}.jpg" alt="" width="1536" height="1024" loading="lazy"><h3>${s[0]}</h3><p>${byS[k].length} bài</p></a>`).join('')};
 const test=()=>{if(st.ok){const p=plan(st.a),s=STAGES[p.s];$('tq').innerHTML=`<p class="mute" style="margin:0">Khóa học đề xuất</p><h1>${s[0]}</h1><p>${s[1]}</p><div class="row"><a class="btn" href="#khoa-${p.s+1}">Vào khóa học</a><button type="button" class="lnk" data-re>Làm lại đánh giá</button></div>${p.L.length?`<h2 style="margin-top:44px">Bài nên học thêm</h2><ul class="path">${p.L.map((x,k)=>node(x[0],k+1,x[1])).join('')}</ul>`:''}`}
 else $('tq').innerHTML=`<div class="mute">Câu ${qi+1}/${Q.length}</div><div class="bar"><i style="width:${(qi+1)/Q.length*100}%"></i></div><h1 style="font-size:clamp(24px,3vw,32px);margin-top:26px">${Q[qi][0]}</h1><div class="opt">${Q[qi][1].map((x,i)=>`<button type="button" data-o="${i}" aria-pressed="${st.a[qi]===i}">${x}</button>`).join('')}</div>${qi?'<button type="button" class="lnk" data-back>Quay lại câu trước</button>':''}`};
 $('tq').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.o){st.a[qi]=+b.dataset.o;if(qi<Q.length-1)qi++;else st.ok=true}else if('back'in b.dataset)qi--;else{st.a=[];st.ok=false;qi=0}test();save();scrollTo(0,0);$('tq').querySelector('.opt button,.btn')?.focus({preventScroll:true})};
