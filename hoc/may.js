@@ -22,8 +22,8 @@ function dung(){
  ghiChu();
 }
 // thứ tự học: mục sau mở khi mục trước đã xong; trong một mục không tua quá chỗ đã nghe
-const PHUT={quansat:4,catrua:3,quan3d:2,xep:2,thutu:2,tinhso:2,hoi:1,sadien:3,khaosat:1,ph:3,kt:3};
-const TUDO=qs.has('demo')||(['localhost','127.0.0.1'].includes(location.hostname)&&!qs.has('khoa')),HIEU={quan3d:'com',catrua:'com',quansat:'kinhlup',xep:'can',thutu:'bang',tinhso:'cot',hoi:'hoi',sadien:'chat',khaosat:'but',ph:'giay',kt:'sach'};
+const PHUT={quansat:4,phongvan:4,catrua:3,quan3d:2,xep:2,thutu:2,tinhso:2,hoi:1,sadien:3,khaosat:1,ph:3,kt:3};
+const TUDO=qs.has('demo')||(['localhost','127.0.0.1'].includes(location.hostname)&&!qs.has('khoa')),HIEU={quan3d:'com',catrua:'com',quansat:'kinhlup',phongvan:'chat',xep:'can',thutu:'bang',tinhso:'cot',hoi:'hoi',sadien:'chat',khaosat:'but',ph:'giay',kt:'sach'};
 const daXong=x=>x.l?!!L[`l${so}${x.l}`]:(L['x'+so]||[]).includes(x.c),duocMo=n=>TUDO||n<1||daXong(DAY[n])||daXong(DAY[n-1]);
 const MOC=()=>L['m'+so]??={},toiDa=k=>TUDO||daXong({c:k})?D[k].dai:(MOC()[k]||0);
 let henBao;const bao=s=>{$('bao').textContent=s;$('bao').hidden=false;clearTimeout(henBao);henBao=setTimeout(()=>$('bao').hidden=true,3200)};
@@ -42,7 +42,10 @@ function sang(b){if(cu?.k=='truyen'){const n=b||0,ma=t=>t&&NVT[t],a=ma(cu.l[n]?.
  F.forEach((e,i)=>{e.classList.toggle('noi',i==v&&v>=0);let d=i==v?w:v;if(d<0||d==i)d=i<(F.length-1)/2?i+1:i>(F.length-1)/2?i-1:i+1;const trai=d<i;e.classList.toggle('lat',QTRAI.includes(e.dataset.a)?!trai:trai)})}for(const e of $('hinh').querySelectorAll('[data-i]')){const i=+e.dataset.i;e.classList.toggle('cho',b!=null&&i>b);e.classList.toggle('dang',b!=null&&i==b)}}
 // tiêu đề: thu nhẹ cho vừa một dòng, dài hẳn thì chia hai dòng cân nhau
 function vuaTieuDe(){for(const e of $('hinh').querySelectorAll('.khung>.tt')){e.style.cssText='white-space:nowrap;width:max-content;max-width:none';const p=e.parentElement,s=getComputedStyle(p),goc=p.querySelector('.goc'),r=p.clientWidth-parseFloat(s.paddingLeft)-(goc&&goc.clientWidth&&!p.matches('.conv,.coweb')?goc.clientWidth*.86:parseFloat(s.paddingRight)),f=parseFloat(getComputedStyle(e).fontSize),k=r/e.offsetWidth;e.style.cssText=k>=1?'max-width:none;white-space:nowrap':k>.8?`max-width:none;white-space:nowrap;font-size:${Math.floor(f*k)}px`:`max-width:${r}px;text-wrap:balance`}}
-function hien(){const j=timB(),K=D[c].k;if(j!=buoc||c!=cuCanh){luu();buoc=j;cuCanh=c;let a=j;while(a>0&&!(K.buoc[a].h&&typeof K.buoc[a].h=='object'))a--;const h=K.buoc[a].h;if(h!=cu){cu=h;$('hinh').innerHTML=ve(h);vuaTieuDe()}
+// nội dung ngắn thì phóng cho đầy khung, tối đa 1,5 lần
+const NOI=new Set(['dem','hai','bang','ct','the','duong','so','pheu','thang','luong']);
+function vuaKhung(h){if(!NOI.has(h.k))return;const T=$('hinh').querySelector('.than'),e=T?.firstElementChild;if(!e)return;const cao=T.clientHeight,cs=getComputedStyle(T),W=T.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),H=cao-parseFloat(cs.paddingTop);const du=()=>[...T.children].reduce((a,x)=>a+x.offsetHeight*(x==e?+e.style.zoom||1:1),0);const dong=()=>new Set([...e.children].map(x=>Math.round((x.offsetTop+x.offsetHeight/2)/60))).size,d0=h.k=='ct'?dong():0;for(const z of [1.5,1.42,1.34,1.26,1.18,1.1]){if(h.k=='so'&&h.nv&&z>1.2)continue;e.style.zoom=z;if(d0&&dong()>d0)continue;if(du()<=H*.9&&e.scrollWidth*z<=W+2&&e.offsetWidth*z<=W+2&&![...e.querySelectorAll('h3,b,td,th,span')].some(x=>x.scrollWidth>x.clientWidth+2&&x.clientWidth))return}e.style.zoom=''}
+function hien(){const j=timB(),K=D[c].k;if(j!=buoc||c!=cuCanh){luu();buoc=j;cuCanh=c;let a=j;while(a>0&&!(K.buoc[a].h&&typeof K.buoc[a].h=='object'))a--;const h=K.buoc[a].h;if(h!=cu){cu=h;$('hinh').innerHTML=ve(h).replace(/(\d) (đ|%|tỷ|triệu|USD|quán|suất)(?![\wÀ-ỹ])/g,'$1\u00a0$2');vuaTieuDe();vuaKhung(h)}
   let b=h.b;for(let q=a+1;q<=j;q++)if(typeof K.buoc[q].h=='number')b=K.buoc[q].h;sang(b);
   $('pLoi').querySelector('.dang')?.classList.remove('dang');const p=$('pLoi').querySelector(`[data-c="${c}"][data-b="${j}"]`);p.classList.add('dang');const P=$('pLoi');if(!P.hidden)P.scrollTo({top:p.offsetTop-P.offsetTop-90,behavior:'smooth'});
   for(const x of $('muc').children)x.toggleAttribute('aria-current',!lop&&x.dataset.c==c)}

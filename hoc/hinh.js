@@ -2,9 +2,9 @@
 const A_=n=>window.ANH[n]||{c:'',r:1.5},anh=(n,p,c)=>`<figure class="ph${c||''}${A_(n).r<1.15?' dung':''}"><img src="anh/${n}.jpg" alt="${A_(n).c||''}" style="object-position:${p||'50% 30%'}">${A_(n).c?`<figcaption>${A_(n).c}</figcaption>`:''}</figure>`;
 const M=(m,f)=>m.map((x,i)=>f(x,i)).join(''),di=i=>`data-i="${i}"`,hv=x=>x.a?anh(x.a,x.o):x.i?vat(x.i):'';
 const sv=(w,h,s)=>`<svg class="ve" viewBox="0 0 ${w} ${h}">${s}</svg>`,tx=(x,y,t,c='',a='middle')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${a}">${t}</text>`;
-const so_=s=>{const q=/^([\d.,/%]+)\s*(.*)$/.exec(s);return q&&q[2]?`<b class="s${q[1].length>6?1:0}">${q[1]}<small>${q[2]}</small></b>`:`<b class="s${s.length>7?1:0}">${s}</b>`};
+const so_=s=>{const q=/^([\d.,/%]+(?:-[\d.,]+%?)?)\s*(.*)$/.exec(s);return q&&q[2]?`<b class="s${q[1].length>6?1:0}">${q[1]}<small>${q[2]}</small></b>`:`<b class="s${s.length>7?1:0}">${s}</b>`};
 // cảnh truyện: c nền chụp từ quán giấy, ai nhân vật đứng, l lời thoại [tên, lời, giấy nhớ]
-const NVT={Lan:'lan',Huy:'huy',Minh:'minh','Cô Hạnh':'hanh','Chú Ba':'ba','Chị Ngân':'ngan','Chú Bình':'binh','Chị Thu':'thu','Bác Sáu':'sau',Mai:'mai','Thảo':'thao','Đạt':'dat','Tuấn':'tuan',Long:'long','Đức':'duc',Quang:'quang'},TENV=Object.fromEntries(Object.entries(NVT).map(x=>[x[1],x[0]])),banV=()=>L.vai||'yen';
+const NVT={Lan:'lan',Huy:'huy',Minh:'minh','Cô Hạnh':'hanh','Chú Ba':'ba','Chị Ngân':'ngan','Chú Bình':'binh','Chị Thu':'thu','Bác Sáu':'sau',Mai:'mai','Cô Mai':'mai','Thầy Quang':'quang','Anh Đức':'duc','Thảo':'thao','Đạt':'dat','Tuấn':'tuan',Long:'long','Đức':'duc',Quang:'quang'},TENV=Object.fromEntries(Object.entries(NVT).map(x=>[x[1],x[0]])),banV=()=>L.vai||'yen';
 // đồ vật giấy, chưa có ảnh thì dùng nét vẽ
 const vat=n=>typeof DO=='object'&&DO.has(n)?`<img class="do" src="do/${n}.webp" alt="">`:ic(n);
 const HINH={
@@ -33,7 +33,7 @@ trich:h=>`<div class="tr${h.a?' co':''}">${h.a?anh(h.a,h.o):''}<blockquote>${h.t
 luoi:h=>`<div class="lu n${h.m.length}">${M(h.m,(x,i)=>`<div ${di(i)}>${anh(x.a,x.o)}<h3>${x.t||''}</h3>${x.p?`<p>${x.p}</p>`:''}</div>`)}</div>`,
 truot:h=>`<div class="ts n${h.m.length}">${M(h.m,(x,i)=>`<div ${di(i)}><i>${i+1}</i><h3>${x.t}</h3>${x.p?`<p>${x.p}</p>`:''}</div>`)}</div>`,
 lich:h=>`<table class="lc"><tr><td></td>${M(h.cot,c=>`<th>${c}</th>`)}</tr>${M(h.m,(r,i)=>`<tr ${di(i)}><th>${r[0]}</th>${M(h.cot,(c,j)=>`<td class="${j>=r[1]&&j<=r[2]?'co':''}">${j==r[1]&&r[3]?r[3]:''}</td>`)}</tr>`)}</table>`,
-dem:h=>`<div class="de">${M(h.m,(x,i)=>`<div ${di(i)}><p>${Array.from({length:x.n},(_,k)=>`<i class="${k<x.to?'to'+(x.tot?' tot':''):''}">${vat(x.i||h.i)}</i>`).join('')}</p><h3>${x.t}</h3></div>`)}</div>`,
+dem:h=>`<div class="de">${M(h.m,(x,i)=>`<div ${di(i)}><p>${Array.from({length:x.n},(_,k)=>`<i class="${k<(x.to??x.n)?'to'+(x.tot?' tot':''):''}">${vat(x.i||h.i)}</i>`).join('')}</p><h3>${x.t}</h3></div>`)}</div>`,
 luong:h=>`<div class="lg2 n${h.m.length}">${M(h.m,(x,i)=>`<div ${di(i)}>${x.ai?`<em>${x.ai}</em>`:''}${hv(x)}<h3>${x.t}</h3>${x.p?`<p>${x.p}</p>`:''}</div>`)}</div>`,
 nguoi:h=>`<div class="ng3">${M(h.m,(x,i)=>`<div ${di(i)}><img src="nv/${x.a}.webp" alt="${x.t}"><h3>${x.t}</h3><p>${x.p}</p></div>`)}</div>`,
 svg:h=>sv(h.w||1400,h.h||620,h.s)};

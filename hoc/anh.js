@@ -11,6 +11,10 @@ window.ANH={
 "c": "Anthony Tan (trái), Davos, 1/2026. Ảnh: Masato Kanda, CC BY 4.0, Wikimedia Commons",
 "r": 1.0
 },
+"blumenthal": {
+"c": "Neil Blumenthal, đồng sáng lập Warby Parker, 2014. Ảnh: The Next Web, CC BY-SA 2.0, Wikimedia Commons",
+"r": 1.5
+},
 "butterfield": {
 "c": "Stewart Butterfield, 2008. Ảnh: Joi Ito, CC BY 2.0, Wikimedia Commons",
 "r": 1.49
@@ -27,6 +31,12 @@ window.ANH={
 "c": "nbcnews.com, chụp ngày 27/12/2026",
 "r": 1.66
 },
+"web-moviepass": {
+"c": "Trang moviepass.com, chụp ngày 27/12/2026"
+},
+"web-jcpenney": {
+"c": "Trang en.wikipedia.org/wiki/JCPenney, chụp ngày 27/12/2026"
+},
 "web-coolmate": {
 "c": "coolmate.me, chụp ngày 27/12/2026",
 "r": 1.93
@@ -38,5 +48,9 @@ window.ANH={
 "web-symcocha": {
 "c": "tapchicongthuong.vn, chụp ngày 27/12/2026",
 "r": 1.66
+},
+"web-wefit": {
+"c": "Ảnh trong bài của TheLEADER, theleader.vn, chụp ngày 27/12/2026",
+"r": 1.78
 }
 };
