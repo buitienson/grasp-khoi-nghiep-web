@@ -27,6 +27,10 @@ window.ANH={
 "c": "Stewart Butterfield, 2008. Ảnh: Joi Ito, CC BY 2.0, Wikimedia Commons",
 "r": 1.49
 },
+"ikea": {
+"c": "Phòng mẫu trong cửa hàng IKEA, 2016. Ảnh: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+"r": 1.5
+},
 "web-dropbox": {
 "c": "Trang chủ dropbox.com, chụp 14/9/2026",
 "r": 1.6
@@ -86,6 +90,12 @@ window.ANH={
 "web-segway": {
 "c": "Trang en.wikipedia.org/wiki/Segway, chụp ngày 27/12/2026"
 },
+"web-lego": {
+"c": "Trang en.wikipedia.org/wiki/Lego, chụp ngày 27/12/2026"
+},
+"web-cocacola": {
+"c": "Trang coca-colacompany.com/about-us/history, chụp ngày 27/12/2026"
+},
 "web-bing": {
 "c": "Trang bing.com, chụp ngày 28/12/2026"
 },
@@ -130,6 +140,10 @@ window.ANH={
 },
 "web-datbike-2019": {
 "c": "Ảnh trong bài của Tuổi Trẻ, tuoitre.vn, chụp ngày 27/12/2026",
+"r": 1.66
+},
+"web-ikea": {
+"c": "lifeathome.ikea.com, chụp ngày 27/12/2026",
 "r": 1.66
 },
 "web-tgtg": {
