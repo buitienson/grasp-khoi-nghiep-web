@@ -19,12 +19,20 @@ window.ANH={
 "c": "Neil Blumenthal, đồng sáng lập Warby Parker, 2014. Ảnh: The Next Web, CC BY-SA 2.0, Wikimedia Commons",
 "r": 1.5
 },
+"systrom": {
+"c": "Kevin Systrom, 2018. Ảnh: Christopher Michel, CC BY 2.0, Wikimedia Commons",
+"r": 0.78
+},
 "butterfield": {
 "c": "Stewart Butterfield, 2008. Ảnh: Joi Ito, CC BY 2.0, Wikimedia Commons",
 "r": 1.49
 },
 "web-slack": {
 "c": "Trang chủ slack.com, chụp 14/9/2026",
+"r": 1.6
+},
+"web-instagram": {
+"c": "Trang đăng nhập instagram.com, chụp 14/9/2026",
 "r": 1.6
 },
 "web-rens": {
@@ -53,6 +61,12 @@ window.ANH={
 "web-repebble": {
 "c": "Trang repebble.com, chụp ngày 27/12/2026"
 },
+"web-segway": {
+"c": "Trang en.wikipedia.org/wiki/Segway, chụp ngày 27/12/2026"
+},
+"web-webvan": {
+"c": "Trang en.wikipedia.org/wiki/Webvan, chụp ngày 27/12/2026"
+},
 "web-coolmate": {
 "c": "coolmate.me, chụp ngày 27/12/2026",
 "r": 1.93
@@ -63,6 +77,10 @@ window.ANH={
 },
 "web-symcocha": {
 "c": "tapchicongthuong.vn, chụp ngày 27/12/2026",
+"r": 1.66
+},
+"web-datbike-2019": {
+"c": "Ảnh trong bài của Tuổi Trẻ, tuoitre.vn, chụp ngày 27/12/2026",
 "r": 1.66
 },
 "web-wefit": {
