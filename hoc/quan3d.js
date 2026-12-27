@@ -12,7 +12,7 @@ export function quan(host,o={}){
  const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:!!o.chup});r.setPixelRatio(Math.min(nho?1.6:2,devicePixelRatio));r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;host.append(r.domElement);r.domElement.setAttribute('aria-label','Sa bàn giấy quán cơm, kéo để xoay');
  const S=new T.Scene(),nenS=mix(NHAT,A,.16),nenM=mix(nenS,INK,.12);S.background=new T.Color(nenS);S.fog=new T.Fog(nenS,64,130);
  const C=new T.PerspectiveCamera(32,1,.5,200),K=new OrbitControls(C,r.domElement);
- K.enableDamping=true;K.enablePan=false;K.minDistance=9;K.maxDistance=54;K.maxPolarAngle=1.54;K.minPolarAngle=1.12;K.minAzimuthAngle=-.62;K.maxAzimuthAngle=.62;
+ K.enableDamping=true;K.enablePan=false;K.enableZoom=false;K.enabled=!o.dung;K.minDistance=9;K.maxDistance=54;K.maxPolarAngle=1.54;K.minPolarAngle=1.12;K.minAzimuthAngle=-.62;K.maxAzimuthAngle=.62;
  PAPER_LIGHT.leak.value.set(mix(INK,'#b08a70',.55));PAPER_LIGHT.wrap.value=.3;PAPER_LIGHT.trans.value=.22;
  const den=paperLights(S,{key:'#fff0d8',keyIntensity:3.1,keyDir:[-.62,1.05,.78],fill:mix('#ffffff',NHAT,.5),fillIntensity:1.5,sky:'#ffffff',ground:mix(SA,A,.2),skyIntensity:1.15,shadowExtent:32,mapSize:nho?1024:2048,distance:60});den.key.shadow.radius=4;
  const giay=paperTextures(r,{color:'#fbf6ec',seed:7,size:512,unitsPerTile:7,normalStrength:1.5,fibres:.55,mottle:.018});
@@ -82,7 +82,7 @@ export function quan(host,o={}){
  const mtT=(w,n)=>P=>{P.fill(TREN);P.layer(g=>g.fillRect(-w,HT-.55,w*2,.6),A,{depth:1});P.layer(g=>g.fillRect(-w,0,w*2,.4),mix(TREN,INK,.18),{depth:.6});const L=Array.from({length:n},(_,i)=>[(i-(n-1)/2)*(w/n),3,1.9,2.9]);cuaSo(P,L,mix(A,'#ffffff',.12));hoaBan(P,L)};
  const t1_=the(shape.rect(26.6,HT),mtT(26.6,5),{thickness:.3,pxPerUnit:34,back:false}),t2_=the(shape.rect(17.6,HT),mtT(17.6,3),{thickness:.3,pxPerUnit:28,back:false}),t3_=t2_.clone();t1_.position.z=8.7;t2_.rotation.y=Math.PI/2;t2_.position.x=13.2;t3_.rotation.y=-Math.PI/2;t3_.position.x=-13.2;
  const tran=nam(shape.rect(26.2,17.4),P=>{P.fill(mix(TUONG,'#ffffff',.3));P.layer(g=>{for(let x=-11;x<12;x+=4.4)g.fillRect(x-.2,0,.4,18)},'#c89a68',{depth:.8})},0,{thickness:.2,pxPerUnit:16,back:'mirror'}),noc=nam(shape.rect(27.4,18.4),P=>P.fill(mix(A,INK,.35)),HT+.1,{thickness:.35,pxPerUnit:8,back:false});tran.position.z=8.7;noc.position.z=9.2;
- const bien=the(shape.roundedRect(11.4,1.9,.3),P=>{P.fill(INK);P.layer(g=>{g.lineWidth=.1;g.strokeStyle=SUN;g.strokeRect(-5.45,.25,10.9,1.4)},SUN,{depth:.4});chu(P,'Cơm trưa cô Hạnh',0,.95,1.05,mix(SUN,'#fff',.45))},{thickness:.24});bien.position.set(0,.35,9);
+ const bien=the(shape.roundedRect(11.4,1.9,.3),P=>{P.fill(INK);P.layer(g=>{g.lineWidth=.1;g.strokeStyle=SUN;g.strokeRect(-5.45,.25,10.9,1.4)},SUN,{depth:.4});chu(P,o.bien||'Cơm trưa cô Hạnh',0,.95,1.05,mix(SUN,'#fff',.45))},{thickness:.24});bien.position.set(0,.35,9);
  tren.add(t1_,t2_,t3_,tran,noc,bien);tren.traverse(q=>q.castShadow=false);nhu(tren,0,0,{tre:.5,y:H});
  // cột góc mặt tiền và đèn trần
  for(const x of[-12.9,12.9]){const c=khoi(.9,H,.9,mix(A,'#ffffff',.08));nhu(c,x,8.4,{tre:.3})}
@@ -127,19 +127,35 @@ export function quan(host,o={}){
  // nhân vật
  const anh=f=>new Promise((a,b)=>{const i=new Image();i.onload=()=>a(i);i.onerror=b;i.src=`nv/${f}.webp`});
  const kho_={},nvT=(f,lat)=>kho_[f+lat]??=anh(f).then(i=>imageCard(i,{height:4.4,paper:giay,thickness:.1,back:'mirror',tooth:.3,contact:.12,flipX:lat,rim:0,maxPx:1100}));
- let ds=[],lan=0;const nguoi=async l=>{const L=++lan;const X=l.length<2?[-2.6]:l.length<3?[-4,-1.1]:[-4.8,-2.6,-.4];for(const x of ds)x.h.set(0,0);ds=[];
-  const kq=await Promise.all(l.map(async([t,f],i)=>{const lat=i>0&&i==l.length-1,a=await nvT(f+'-nghe',lat),b=await nvT(f+'-noi',lat).catch(()=>null);return{t,i,a,b}}));if(L!=lan||!host.isConnected)return;
-  for(const h of nvH){S.remove(h.group);ban.splice(ban.indexOf(h),1)}nvH.length=0;ds=kq.map(({t,i,a,b})=>{const q=new T.Group();q.add(a);if(b)q.add(b);const h=dat(q,X[i],4.5+(i%2)*-.35,{});nvH.push(h);h.set(1,.15+i*.16);return{t,a,b,h}});hien();if(cuoi)ngNoi(cuoi)};
+ let ds=[],lan=0;const nguoi=async l=>{const L=++lan;if(!l.length){cuoi='';for(const h of nvH){S.remove(h.group);ban.splice(ban.indexOf(h),1)}nvH.length=0;ds=[];return}const X=l.length<2?[-2.6]:l.length<3?[-4,-1.1]:[-4.8,-2.6,-.4];for(const x of ds)x.h.set(0,0);ds=[];
+  const kq=await Promise.all(l.map(async([t,f],i)=>{const lat=false,a=await nvT(f+'-nghe',lat),b=await nvT(f+'-noi',lat).catch(()=>null);return{t,i,trai:/^ba($|-)/.test(f),a,b}}));if(L!=lan||!host.isConnected)return;
+  for(const h of nvH){S.remove(h.group);ban.splice(ban.indexOf(h),1)}nvH.length=0;ds=kq.map(({t,i,a,b,trai})=>{const q=new T.Group();q.add(a);if(b)q.add(b);const h=dat(q,X[i],4.5+(i%2)*-.35,{});nvH.push(h);h.set(1,.15+i*.16);return{t,a,b,h,trai}});hien();quayMat();if(cuoi)ngNoi(cuoi)};
  const nvH=[];let cuoi='';const hien=()=>ds.forEach(x=>{const n=x.t==cuoi&&x.b;x.a.visible=!n;if(x.b)x.b.visible=!!n});
- const ngNoi=t=>{cuoi=t;hien();const j=ds.findIndex(x=>x.t==t);nhin(j<0?'nhom':['p0',ds.length<3?'p2':'p1','p2'][j])};
+ // người nghe quay về người nói, người nói quay về người vừa đối đáp
+ let truocNoi='';const quayMat=()=>{const v=ds.findIndex(x=>x.t==cuoi);let w=ds.findIndex(x=>x.t==truocNoi);ds.forEach((x,i)=>{let d=i==v?w:v;if(d<0||d==i)d=i<(ds.length-1)/2?i+1:i>(ds.length-1)/2?i-1:i+1;const trai=d<i,goc=x.trai;for(const m of [x.a,x.b])if(m)m.scale.x=Math.abs(m.scale.x)*(trai==goc?1:-1)})};
+ const ngNoi=t=>{if(t!=cuoi)truocNoi=cuoi;cuoi=t;quayMat();hien();const j=ds.findIndex(x=>x.t==t);nhin(j<0?'nhom':['p0',ds.length<3?'p2':'p1','p2'][j])};
  // chấm bấm được
  const cham=[];S.updateMatrixWorld(true);const TAM={quay:[2.2,3.4,-4.2],noi:[-3.9,4.8,-6.2],so:[9.6,3.4,-4],td:[.05,6.6,-7.8],xo:[10.9,2.3,3.4],tu:[-10.6,6,-5.6]};
  for(const x of o.cham||[]){const b=document.createElement('button');b.type='button';b.className='cham'+(x.trai?' trai':'');b.innerHTML=`<i></i><span>${x.t}</span>`;b.onclick=()=>o.bam(x,b);host.append(b);cham.push([b,new T.Vector3(...TAM[x.o])])}
- const GN={vao:[[2.6,7.3,27],[1.6,3.7,-2]],toan:[[9,9,45],[2,6,-1]],ban:[[-2,6.9,23],[-1.2,2.6,0]],quay:[[8.6,6.9,8],[4.6,2.9,-5]],goc:[[-9.6,6.6,20],[1,2.9,-2]],so:[[11.6,6.2,3.6],[8.6,2.6,-4.8]],nhom:[[-2.9,4.9,17],[-2.6,2.1,2]],p0:[[-6.4,4.2,14.6],[-3.4,2.3,2]],p1:[[-2.6,4,14.4],[-2.6,2.3,2]],p2:[[1.4,4.2,14.6],[-1.8,2.3,2]]};
+ const GN={vquay:[[5.5,5.4,5.5],[5,2.9,-5]],vso:[[10.2,5.6,1.8],[9.9,2.5,-4.2]],vnoi:[[-1.6,5.6,4],[-3.9,3,-6.2]],vtd:[[.6,5.8,3.5],[.05,5.4,-7.8]],vxo:[[9.4,4.6,12.5],[10.7,1.2,3.2]],ca:[[1.2,8.6,25.5],[2,3.1,-1]],vao:[[2.6,7.3,27],[1.6,3.7,-2]],toan:[[9,9,45],[2,6,-1]],ban:[[-2,6.9,23],[-1.2,2.6,0]],quay:[[8.6,6.9,8],[4.6,2.9,-5]],goc:[[-9.6,6.6,20],[1,2.9,-2]],so:[[11.6,6.2,3.6],[8.6,2.6,-4.8]],nhom:[[-2.9,4.9,17],[-2.6,2.1,2]],p0:[[-6.4,4.2,14.6],[-3.4,2.3,2]],p1:[[-2.6,4,14.4],[-2.6,2.3,2]],p2:[[1.4,4.2,14.6],[-1.8,2.3,2]]};
  let dich=null;const nhin=(t,ngay)=>{const[a,b]=GN[t]||GN.toan;const hep=host.clientWidth/host.clientHeight;const f=hep<1.35?Math.min(1.75,1.35/hep):1;const p=new T.Vector3(...a),q=new T.Vector3(...b);p.sub(q).multiplyScalar(f).add(q);K.maxDistance=58*Math.max(1,f);if(ngay){C.position.copy(p);K.target.copy(q);dich=null}else dich=[p,q]};
  K.addEventListener('start',()=>dich=null);
- const co=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;r.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix()};const ro=new ResizeObserver(co);ro.observe(host);co();nhin('toan',true);gio(o.gio??10.5);
+ const co=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;r.setSize(w,h);C.aspect=w/h;const v=parseFloat(getComputedStyle(host).getPropertyValue('--lech'))||0;v?C.setViewOffset(w,h,Math.round(w*v/2),0,w,h):C.clearViewOffset();C.updateProjectionMatrix()};const ro=new ResizeObserver(co);ro.observe(host);host.addEventListener('lech',co);co();nhin('toan',true);gio(o.gio??10.5);
  const yen=o.chup||matchMedia('(prefers-reduced-motion:reduce)').matches;if(yen){ban.forEach(h=>h.reset(1));moc.concat(xe).forEach(m=>{m.s=m.mo??1;m.g.scale.y=Math.max(.001,m.s)*(m.ty||1)})}else ban.forEach(h=>h.set(1,h.delay));
+ // một ca bán trưa: khách vào mua, suất trên quầy vơi dần, suất thừa đổ vào thùng
+ const viec=new Set,datSuat=n=>{suat.count=n;com.visible=false;cho.forEach(x=>x.visible=false)},KH=['thao-nghe','tuan-nghe','dat-nghe','long-nghe','huy-nghe','sau-nghe','minh-nghe','lan-nghe'];
+ const caTrua=async(nau,khach,bao)=>{const ngu=await Promise.all(KH.map(f=>nvT(f,false).catch(()=>null))),mau=ngu.filter(Boolean),N=13,L=[];if(!host.isConnected)return;datSuat(nau);
+  const ban_=n=>Math.min(nau,Math.round(khach*n/N));
+  if(!yen)for(let i=0;i<N;i++){const m=mau[i%mau.length].clone(),g=new T.Group();m.visible=true;g.add(m);g.visible=false;S.add(g);L.push({g,i,t:-i*.46,x:.6+(i*5%4)*2.5,het:khach*(i+.35)/N>nau,da:0})}
+  await new Promise(ok=>{if(yen){datSuat(nau-ban_(N));bao(1,ban_(N));return ok()}
+   const D1=1.5,D2=.45,D3=1.9,tong=N*.46+D1+D2+D3;let T0=0,xg=0;const em=k=>k*k*(3-2*k);
+   const f=dt=>{T0+=dt;for(const q of L){q.t+=dt;const t=q.t;if(t<0||t>D1+D2+D3){q.g.visible=false;continue}q.g.visible=true;const di=t<D1||t>D1+D2;let x,z;
+     if(t<D1){const k=em(t/D1);x=-15+(q.x+15)*k;z=5.5+(-1.9-5.5)*k*k}else if(t<D1+D2){x=q.x;z=-1.9;if(!q.da){q.da=1;xg++;const n=ban_(xg);suat.count=nau-n;bao(xg/N,n,q.het);if(!q.het&&q.i%2)cho[(q.i*3)%cho.length].visible=true}}else{const k=em((t-D1-D2)/D3);x=q.x+(17.5-q.x)*k;z=-1.9+(8.6+1.9)*Math.min(1,k*1.5)}
+     q.g.position.set(x,di?Math.abs(Math.sin(t*9))*.16:0,z);q.g.rotation.z=di?Math.sin(t*9)*.05:q.het?Math.sin(t*28)*.09:0;if(q.het&&t>D1){q.g.scale.setScalar(.96)}}
+    if(T0>tong){viec.delete(f);L.forEach(q=>S.remove(q.g));ok()}};viec.add(f)});
+  const thua=nau-ban_(N);if(!thua)return;
+  await new Promise(ok=>{if(yen){suat.count=0;com.visible=true;bao(2,thua);return ok()}suat.updateWorldMatrix(true,false);const B=[];for(let i=0;i<thua;i++){suat.getMatrixAt(i,d0.matrix);const a=new T.Vector3().setFromMatrixPosition(d0.matrix).applyMatrix4(suat.matrixWorld),m=bat.clone();m.position.copy(a);m.visible=false;S.add(m);B.push({m,a,t:-(thua-1-i)*.11,x:0})}
+   let roi=0;const den1=new T.Vector3(10.9,1.7,3.2),f=dt=>{for(const b of B){if(b.x)continue;b.t+=dt;if(b.t<0)continue;if(!b.m.visible){b.m.visible=true;suat.count=Math.max(0,suat.count-1)}const k=Math.min(1,b.t/.7);b.m.position.lerpVectors(b.a,den1,k);b.m.position.y+=Math.sin(k*Math.PI)*3.4;b.m.rotation.z=k*4;if(k==1){b.x=1;S.remove(b.m);com.visible=true;roi++;bao(2,roi)}}if(roi==thua){viec.delete(f);ok()}};viec.add(f)})};
  let id,v=new T.Vector3(),t1=performance.now(),tg=0;const no=(m,dt,d)=>{m.v+=((d-m.s)*70-m.v*9)*dt;m.s+=m.v*dt;m.g.scale.y=Math.max(.001,m.s)*(m.ty||1);m.g.visible=m.s>.01};
  const ve=()=>{id=requestAnimationFrame(ve);if(!host.isConnected){dung();return}const t=performance.now(),dt=Math.min(.033,(t-t1)/1000);t1=t;tg+=dt;
   if(dich){const k=1-Math.pow(.05,dt);C.position.lerp(dich[0],k);K.target.lerp(dich[1],k);if(C.position.distanceTo(dich[0])<.05)dich=null}K.update();
@@ -147,7 +163,8 @@ export function quan(host,o={}){
   if(!yen){for(const m of moc)if(tg>m.tre)no(m,dt,1);for(const m of moc)if(m.treo!=null)m.g.rotation.z=Math.sin(tg*1.1+m.treo)*.03;for(const c of troi)c.g.position.x=c.x+Math.sin(tg*.12+c.t)*1.1}for(const c of chayXe){c.g.visible=C.position.z>30;if(!yen){c.g.position.x+=c.v*dt;if(Math.abs(c.g.position.x)>46)c.g.position.x=-Math.sign(c.v)*46}}for(const x of xe)yen?(x.g.scale.y=x.mo*.72||.001,x.g.visible=!!x.mo):no(x,dt,x.mo);
   for(const x of ds)x.h.group.rotation.z=x.t==cuoi?Math.sin(tg*5)*.012:0;
   if(mua.visible){for(let i=0;i<NM;i++){const p=gm[i];p[1]-=dt*11;if(p[1]<-.2)p[1]=14;d0.position.set(p[0],p[1],p[2]);d0.rotation.set(0,0,.1);d0.updateMatrix();mua.setMatrixAt(i,d0.matrix)}mua.instanceMatrix.needsUpdate=true}
+  for(const f of viec)f(dt);
   r.render(S,C);
   for(const[b,p]of cham){v.copy(p).project(C);b.style.visibility=v.z<1?'':'hidden';b.style.transform=`translate(${b.classList.contains('trai')?'calc(-100% + 16px)':'-16px'},-50%) translate(${(v.x+1)/2*host.clientWidth}px,${(1-v.y)/2*host.clientHeight}px)`}};
  const dung=()=>{cancelAnimationFrame(id);ro.disconnect();K.dispose();S.traverse(m=>{m.geometry?.dispose();[].concat(m.material||[]).forEach(x=>{x.map?.dispose();x.dispose()})});r.dispose()};ve();
- return{gio,nhin,dung,nguoi,noi:ngNoi}}
+ return{gio,nhin,dung,nguoi,noi:ngNoi,datSuat,caTrua}}
