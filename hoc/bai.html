@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khóa khởi nghiệp cơ bản | GRASP Culture &amp; Creative Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hoc.css"></head><body>
+<header><a href="../index.html#co-ban">GRASP <small>Khóa khởi nghiệp cơ bản</small></a><select id="chon" aria-label="Chọn buổi học"></select></header>
+<div id="app">
+<main id="giua"><div id="san"><div id="tam"><div id="hinh"></div><p id="phude"></p></div><button id="phat1" type="button" aria-label="Phát bài giảng"></button><section id="hoi" hidden></section></div>
+<div id="dk"><button id="bPhat" type="button">Phát</button><button id="bLui" type="button" aria-label="Lùi một đoạn"></button><button id="bToi" type="button" aria-label="Tới một đoạn"></button><input id="tua" type="range" min="0" max="1000" value="0" aria-label="Vị trí trong buổi học"><span id="gio"></span><select id="toc" aria-label="Tốc độ"><option value=".75">0,75x</option><option value="1" selected>1x</option><option value="1.25">1,25x</option><option value="1.5">1,5x</option></select><button id="bPd" type="button" aria-pressed="true">Phụ đề</button><button id="bTm" type="button" aria-label="Toàn màn hình"></button></div><div id="hd" aria-label="Hoạt động trong buổi học"></div></main>
+<aside id="phai"><nav id="muc" aria-label="Các phần của buổi học"></nav><div role="tablist" id="the"><button type="button" role="tab" data-p="loi" aria-selected="true">Lời giảng</button><button type="button" role="tab" data-p="tn" aria-selected="false">Thuật ngữ</button><button type="button" role="tab" data-p="gc" aria-selected="false">Ghi chú</button><button type="button" role="tab" data-p="ng" aria-selected="false">Nguồn</button></div><div id="pLoi"></div><div id="pTn" hidden></div><div id="pGc" hidden><textarea id="gc" aria-label="Ghi chú của bạn" placeholder="Ghi chú được lưu trên trình duyệt này."></textarea></div><div id="pNg" hidden></div></aside>
+</div>
+<script src="mo.js"></script><script src="mau.js"></script><script src="ds.js"></script><script src="anh.js"></script><script src="icon.js"></script><script src="hinh.js"></script><script src="tt.js"></script><script src="may.js"></script>
+</body></html>
