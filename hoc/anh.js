@@ -35,6 +35,10 @@ window.ANH={
 "c": "Trang đăng nhập instagram.com, chụp 14/9/2026",
 "r": 1.6
 },
+"web-airbnb": {
+"c": "Trang chủ airbnb.com, chụp 14/9/2026",
+"r": 1.6
+},
 "web-rens": {
 "c": "Ảnh trong bài của TheLEADER, theleader.vn, chụp ngày 27/12/2026",
 "r": 1.78
@@ -64,8 +68,32 @@ window.ANH={
 "web-segway": {
 "c": "Trang en.wikipedia.org/wiki/Segway, chụp ngày 27/12/2026"
 },
+"web-bing": {
+"c": "Trang bing.com, chụp ngày 28/12/2026"
+},
+"web-google": {
+"c": "Trang google.com, chụp ngày 27/12/2026"
+},
+"web-spotify": {
+"c": "Trang open.spotify.com, chụp ngày 27/12/2026"
+},
+"web-sasson": {
+"c": "Trang en.wikipedia.org/wiki/Steven_Sasson, chụp ngày 28/12/2026"
+},
+"web-zipcar": {
+"c": "Trang en.wikipedia.org/wiki/Zipcar, chụp ngày 27/12/2026"
+},
+"web-linkedin": {
+"c": "Trang linkedin.com, chụp ngày 27/12/2026"
+},
+"web-netflix-prize": {
+"c": "Trang en.wikipedia.org/wiki/Netflix_Prize, chụp ngày 27/12/2026"
+},
 "web-webvan": {
 "c": "Trang en.wikipedia.org/wiki/Webvan, chụp ngày 27/12/2026"
+},
+"web-snapchat": {
+"c": "Trang en.wikipedia.org/wiki/Snapchat, chụp ngày 27/12/2026"
 },
 "web-coolmate": {
 "c": "coolmate.me, chụp ngày 27/12/2026",
@@ -83,12 +111,28 @@ window.ANH={
 "c": "Ảnh trong bài của Tuổi Trẻ, tuoitre.vn, chụp ngày 27/12/2026",
 "r": 1.66
 },
+"web-tgtg": {
+"c": "toogoodtogo.com, chụp ngày 27/12/2026",
+"r": 1.66
+},
+"web-abivin": {
+"c": "abivin.com, chụp ngày 27/12/2026",
+"r": 1.66
+},
 "web-wefit": {
 "c": "Ảnh trong bài của TheLEADER, theleader.vn, chụp ngày 27/12/2026",
 "r": 1.78
 },
 "web-monhue": {
 "c": "Ảnh trong bài của VnExpress, vnexpress.net, chụp ngày 27/12/2026",
+"r": 1.66
+},
+"web-st25": {
+"c": "e.vnexpress.net, chụp ngày 27/12/2026",
+"r": 1.66
+},
+"web-veca": {
+"c": "veca.app, chụp ngày 27/12/2026",
 "r": 1.66
 }
 };
