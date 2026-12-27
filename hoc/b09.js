@@ -5,7 +5,7 @@ d=(p,c='var(--ink)')=>`<path d="${p}" fill="none" stroke="${c}" stroke-width="4"
 g=(i,s)=>`<g data-i="${i}">${s}</g>`,B6='font-weight:600;';
 BAI({canh:[
 {ten:'Hai quán cùng nói để xem thêm',buoc:[
-V('','Thứ tư của tuần thứ sáu, mười hai giờ trưa. Huy sốt ruột nên rủ cả nhóm sang chào quán cơm chú Bình, cách quán cô Hạnh vài căn.',{c:'vao',ai:[],n:1}),
+V('','Thứ tư của tuần thứ sáu, mười hai giờ trưa. Huy sốt ruột nên rủ cả nhóm sang chào quán cơm chú Bình, cách quán cô Hạnh vài căn.',{c:'vao-binh',ai:[],n:1}),
 V('Huy','Chú ơi, nhóm cháu có hệ thống đặt suất trước, có biểu mẫu, có nhóm chat, có cả bảng tổng hợp tự động ạ.',{c:'quay',ai:['huy','binh','ban']}),
 V('Chú Bình','Ờ, nghe cũng hay. Mà chú đang đông khách, để chú xem thêm đã nhé.'),
 V('Huy','Dạ, chú cứ xem, lúc nào cần thì gọi cháu ạ.'),
