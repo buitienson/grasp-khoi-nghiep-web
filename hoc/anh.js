@@ -27,8 +27,20 @@ window.ANH={
 "c": "Stewart Butterfield, 2008. Ảnh: Joi Ito, CC BY 2.0, Wikimedia Commons",
 "r": 1.49
 },
+"web-dropbox": {
+"c": "Trang chủ dropbox.com, chụp 14/9/2026",
+"r": 1.6
+},
+"web-buffer": {
+"c": "Trang chủ buffer.com, chụp 14/9/2026",
+"r": 1.6
+},
 "web-slack": {
 "c": "Trang chủ slack.com, chụp 14/9/2026",
+"r": 1.6
+},
+"web-zappos": {
+"c": "Trang chủ zappos.com, chụp 14/9/2026",
 "r": 1.6
 },
 "web-instagram": {
@@ -47,6 +59,9 @@ window.ANH={
 "c": "nbcnews.com, chụp ngày 27/12/2026",
 "r": 1.66
 },
+"web-elsa": {
+"c": "Trang elsaspeak.com, chụp ngày 28/12/2026"
+},
 "web-stripe": {
 "c": "Trang stripe.com, chụp ngày 27/12/2026"
 },
@@ -55,6 +70,9 @@ window.ANH={
 },
 "web-moviepass": {
 "c": "Trang moviepass.com, chụp ngày 27/12/2026"
+},
+"web-warby": {
+"c": "Trang en.wikipedia.org/wiki/Warby_Parker, chụp ngày 27/12/2026"
 },
 "web-jcpenney": {
 "c": "Trang en.wikipedia.org/wiki/JCPenney, chụp ngày 27/12/2026"
@@ -91,6 +109,9 @@ window.ANH={
 },
 "web-webvan": {
 "c": "Trang en.wikipedia.org/wiki/Webvan, chụp ngày 27/12/2026"
+},
+"web-juicero": {
+"c": "Trang en.wikipedia.org/wiki/Juicero, chụp ngày 27/12/2026"
 },
 "web-snapchat": {
 "c": "Trang en.wikipedia.org/wiki/Snapchat, chụp ngày 27/12/2026"
