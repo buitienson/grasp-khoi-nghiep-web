@@ -284,3 +284,4 @@ body:not(.doc) :is(.k-chat,.k-dt) .dtw>.dt:first-child{width:760px}:is(.k-chat,.
 .k-truot .ts>div{aspect-ratio:auto!important}
 :is(.k-luong,.k-duong,.k-giay) :is(p,li,span){text-align:left!important}
 .khung p.ngu{text-align:left}
+.doc .khung .dg p,.doc .khung li>p,.doc .khung .o p{text-wrap:balance}.doc .dg i .do{max-width:78%;max-height:78%;object-fit:contain}

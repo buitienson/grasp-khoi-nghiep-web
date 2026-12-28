@@ -1,1 +1,1 @@
-const DO=new Set(["bang", "but", "can", "canhbao", "chat", "co", "com", "cot", "dau", "dongho", "giay", "hoi", "kinhlup", "lich", "mui", "nguoi", "nhom", "sach", "tien", "x"]);
+const DO=new Set(["bando", "bang", "bua", "but", "can", "canhbao", "chat", "co", "com", "cot", "cuahang", "dau", "den", "dienthoai", "dongho", "ghim", "giay", "giaydep", "hoi", "hop", "khoa", "kinhlup", "lich", "mayanh", "maytinh", "mic", "mui", "nguoi", "nha", "nhan", "nhom", "pheu", "rac", "rang", "sach", "tay", "thu", "tien", "truong", "x"]);
