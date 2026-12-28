@@ -53,7 +53,7 @@ export function phong(host,o={}){
  }
  // nhân vật
  const NZ=SAN?-1.9:4.6,NY=SAN?1.15:0,anh=f=>new Promise((a,b)=>{const i=new Image();i.onload=()=>a(i);i.onerror=b;i.src=`nv/${f}.webp`}),kho_={},nvT=(f,lat)=>kho_[f+lat]??=anh(f).then(i=>imageCard(i,{height:4.6,paper:giay,thickness:.1,back:'mirror',tooth:.3,contact:.12,flipX:lat,rim:0,maxPx:1100}));
- const nvH=[];let ds=[],lan=0,cuoi='';const hien=()=>ds.forEach(x=>{const n=x.t==cuoi&&x.b;x.a.visible=!n;if(x.b)x.b.visible=!!n});
+ const nvH=[];let ds=[],lan=0,cuoi='',mo=false;const ngheMoi=e=>{if(!host.isConnected)return document.removeEventListener('moi',ngheMoi);mo=e.detail;hien()};document.addEventListener('moi',ngheMoi);const hien=()=>ds.forEach(x=>{const n=mo&&x.t==cuoi&&x.b;x.a.visible=!n;if(x.b)x.b.visible=!!n});
  const nguoi=async l=>{const L=++lan,X=l.length<2?[-2.6]:l.length<3?[-4,-1.1]:l.length<4?[-4.8,-2.6,-.4]:[-6,-3.9,-1.8,.3];for(const x of ds)x.h.set(0,0);ds=[];
   const kq=await Promise.all(l.map(async([t,f],i)=>{const lat=false;return{t,i,trai:/^ba($|-)/.test(f),a:await nvT(f+'-nghe',lat),b:await nvT(f+'-noi',lat).catch(()=>null)}}));if(L!=lan||!host.isConnected)return;
   for(const h of nvH){S.remove(h.group);ban.splice(ban.indexOf(h),1)}nvH.length=0;ds=kq.map(({t,i,a,b,trai})=>{const q=new T.Group();q.add(a);if(b)q.add(b);const h=dat(q,X[i]??X.at(-1)+2,NZ-(i%2)*.35,{y:NY});nvH.push(h);yen?h.reset(1):h.set(1,.15+i*.16);return{t,a,b,h,trai}});hien();quayMat();if(cuoi)noi(cuoi)};

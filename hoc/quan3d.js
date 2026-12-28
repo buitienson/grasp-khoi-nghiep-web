@@ -130,7 +130,7 @@ export function quan(host,o={}){
  let ds=[],lan=0;const nguoi=async l=>{const L=++lan;if(!l.length){cuoi='';for(const h of nvH){S.remove(h.group);ban.splice(ban.indexOf(h),1)}nvH.length=0;ds=[];return}const X=l.length<2?[-2.6]:l.length<3?[-4,-1.1]:[-4.8,-2.6,-.4];for(const x of ds)x.h.set(0,0);ds=[];
   const kq=await Promise.all(l.map(async([t,f],i)=>{const lat=false,a=await nvT(f+'-nghe',lat),b=await nvT(f+'-noi',lat).catch(()=>null);return{t,i,trai:/^ba($|-)/.test(f),a,b}}));if(L!=lan||!host.isConnected)return;
   for(const h of nvH){S.remove(h.group);ban.splice(ban.indexOf(h),1)}nvH.length=0;ds=kq.map(({t,i,a,b,trai})=>{const q=new T.Group();q.add(a);if(b)q.add(b);const h=dat(q,X[i],4.5+(i%2)*-.35,{});nvH.push(h);h.set(1,.15+i*.16);return{t,a,b,h,trai}});hien();quayMat();if(cuoi)ngNoi(cuoi)};
- const nvH=[];let cuoi='';const hien=()=>ds.forEach(x=>{const n=x.t==cuoi&&x.b;x.a.visible=!n;if(x.b)x.b.visible=!!n});
+ const nvH=[];let cuoi='',mo=false;const ngheMoi=e=>{if(!host.isConnected)return document.removeEventListener('moi',ngheMoi);mo=e.detail;hien()};document.addEventListener('moi',ngheMoi);const hien=()=>ds.forEach(x=>{const n=mo&&x.t==cuoi&&x.b;x.a.visible=!n;if(x.b)x.b.visible=!!n});
  // người nghe quay về người nói, người nói quay về người vừa đối đáp
  let truocNoi='';const quayMat=()=>{const v=ds.findIndex(x=>x.t==cuoi);let w=ds.findIndex(x=>x.t==truocNoi);ds.forEach((x,i)=>{let d=i==v?w:v;if(d<0||d==i)d=i<(ds.length-1)/2?i+1:i>(ds.length-1)/2?i-1:i+1;const trai=d<i,goc=x.trai;for(const m of [x.a,x.b])if(m)m.scale.x=Math.abs(m.scale.x)*(trai==goc?1:-1)})};
  const ngNoi=t=>{if(t!=cuoi)truocNoi=cuoi;cuoi=t;quayMat();hien();const j=ds.findIndex(x=>x.t==t);nhin(j<0?'nhom':['p0',ds.length<3?'p2':'p1','p2'][j])};
